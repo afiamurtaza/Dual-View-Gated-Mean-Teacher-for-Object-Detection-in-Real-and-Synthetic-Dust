@@ -1,0 +1,69 @@
+{
+  "seed": 2026,
+  "batch_size": 4,
+  "severities": [
+    "mild",
+    "moderate",
+    "severe"
+  ],
+  "path_tokens": {
+    "val2017/": "clean COCO val2017 root",
+    "synth/": "relative to data/processed/coco6/"
+  },
+  "streams": {
+    "streamA_clean": {
+      "length": 92,
+      "phases": {
+        "clean": 92
+      }
+    },
+    "streamA_mild": {
+      "length": 92,
+      "phases": {
+        "dust": 92
+      }
+    },
+    "streamA_moderate": {
+      "length": 92,
+      "phases": {
+        "dust": 92
+      }
+    },
+    "streamA_severe": {
+      "length": 92,
+      "phases": {
+        "dust": 92
+      }
+    },
+    "cdc_mild": {
+      "length": 139,
+      "phases": {
+        "clear1": 24,
+        "dust": 92,
+        "clear2": 23
+      }
+    },
+    "cdc_moderate": {
+      "length": 139,
+      "phases": {
+        "clear1": 24,
+        "dust": 92,
+        "clear2": 23
+      }
+    },
+    "cdc_severe": {
+      "length": 139,
+      "phases": {
+        "clear1": 24,
+        "dust": 92,
+        "clear2": 23
+      }
+    },
+    "probe_retention": {
+      "length": 47,
+      "phases": {
+        "retention": 47
+      }
+    }
+  }
+}

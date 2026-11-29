@@ -1,0 +1,57 @@
+# Synthetic dust generator config (COCO_DATA_PREP.md Step 7).
+# Tune `severities` and colours on DEV only (by eye + source-model AP drop), then freeze.
+# Changing anything here after eval is rendered requires bumping gen_version and re-rendering ALL methods' inputs.
+gen_version: 2   # v2: SIRB Table 5 colours + near_offset
+seed: 1234
+jpeg_quality: 95
+
+# scalar beta per severity; per-channel beta_c = beta * channel_ratio_c.  d is normalised depth in [0,1].
+severities:          # PROVISIONAL (25 Nov): first look by eye; tune on dev by source-model AP drop.
+                     # Not comparable to SIRB's beta in [0.3, 0.6]: SIRB's depth has a different scale from our normalised d in [0,1].
+  mild: 1.5
+  moderate: 3.0
+  severe: 5.0
+
+# effective depth = near_offset + (1 - near_offset) * d, so the nearest scene point is not at zero
+# distance (per-image normalised depth otherwise leaves near objects almost dust-free)
+near_offset: 0.25
+
+# PROJECT ASSUMPTION (not from SIRB, which uses one scalar beta): blue is attenuated faster than red in dust
+# (qualitative claim in SIRB Sec. 1, citing Zhi et al. 2016). Set to [1,1,1] to match SIRB's scalar beta.
+channel_ratio: [0.85, 1.0, 1.25]   # R, G, B
+
+# Airlight colours A (RGB, [0,1]): all 21 global colour-deviation values from SIRB, Table 5
+# (Si et al., "A Comprehensive Benchmark Analysis for Sand Dust Image Reconstruction", arXiv:2202.03031v2, ACM MM 2022).
+# SIRB took them from the maximum-depth region of real sandstorm photos; all satisfy R > G > B.
+# NOTE: we use the standard scattering model with these colours, NOT SIRB's synthesis
+# (SIRB: I = (J - A')t + A with complementary colour A' = 1 - A).
+airlight_palette:
+  - [0.78431, 0.58039, 0.38824]   # #C89463
+  - [0.77647, 0.52157, 0.23922]   # #C6853D
+  - [0.75686, 0.44314, 0.21569]   # #C17137
+  - [0.73333, 0.61176, 0.52941]   # #BB9C87
+  - [0.72549, 0.66275, 0.61176]   # #B9A99C
+  - [0.72549, 0.4549, 0.33333]   # #B97455
+  - [0.71765, 0.55686, 0.33725]   # #B78E56
+  - [0.7098, 0.43529, 0.29412]   # #B56F4B
+  - [0.70196, 0.47843, 0.26275]   # #B37A43
+  - [0.70196, 0.56863, 0.38824]   # #B39163
+  - [0.6549, 0.44314, 0.20784]   # #A77135
+  - [0.64706, 0.53725, 0.38039]   # #A58961
+  - [0.63137, 0.2902, 0.06275]   # #A14A10
+  - [0.59608, 0.38824, 0.22353]   # #986339
+  - [0.59216, 0.47843, 0.21961]   # #977A38
+  - [0.54902, 0.43137, 0.21961]   # #8C6E38
+  - [0.51765, 0.40392, 0.29804]   # #84674C
+  - [0.5098, 0.41176, 0.20392]   # #826934
+  - [0.4902, 0.43137, 0.2902]   # #7D6E4A
+  - [0.48627, 0.46275, 0.41569]   # #7C766A
+  - [0.43529, 0.33725, 0.2]   # #6F5633
+
+# small seeded per-image variation
+jitter:
+  beta_rel: 0.10      # beta *= U(1 - x, 1 + x)
+  airlight_abs: 0.03  # each A channel += U(-x, x)
+
+# cap for re-degradation factor k used by the adaptation method
+k_max: 3.0

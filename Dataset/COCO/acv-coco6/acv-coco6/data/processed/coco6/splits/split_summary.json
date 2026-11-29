@@ -1,0 +1,99 @@
+{
+  "seed": 0,
+  "ratios": {
+    "dev": 0.4,
+    "eval": 0.4,
+    "probe": 0.2
+  },
+  "pool_size": 234,
+  "screening_sha256": "4727a5798607d3ea1d6dd33229122e70b749ca8864c1481f39ba2d4e698593fe",
+  "splits": {
+    "dev": {
+      "images": 95,
+      "per_class": {
+        "person": {
+          "images": 67,
+          "instances": 376
+        },
+        "car": {
+          "images": 65,
+          "instances": 321
+        },
+        "truck": {
+          "images": 36,
+          "instances": 58
+        },
+        "bus": {
+          "images": 48,
+          "instances": 79
+        },
+        "motorcycle": {
+          "images": 16,
+          "instances": 47
+        },
+        "bicycle": {
+          "images": 14,
+          "instances": 25
+        }
+      }
+    },
+    "eval": {
+      "images": 92,
+      "per_class": {
+        "person": {
+          "images": 71,
+          "instances": 367
+        },
+        "car": {
+          "images": 66,
+          "instances": 303
+        },
+        "truck": {
+          "images": 37,
+          "instances": 63
+        },
+        "bus": {
+          "images": 48,
+          "instances": 73
+        },
+        "motorcycle": {
+          "images": 17,
+          "instances": 60
+        },
+        "bicycle": {
+          "images": 14,
+          "instances": 31
+        }
+      }
+    },
+    "probe": {
+      "images": 47,
+      "per_class": {
+        "person": {
+          "images": 30,
+          "instances": 137
+        },
+        "car": {
+          "images": 33,
+          "instances": 133
+        },
+        "truck": {
+          "images": 18,
+          "instances": 26
+        },
+        "bus": {
+          "images": 24,
+          "instances": 34
+        },
+        "motorcycle": {
+          "images": 8,
+          "instances": 42
+        },
+        "bicycle": {
+          "images": 7,
+          "instances": 13
+        }
+      }
+    }
+  }
+}

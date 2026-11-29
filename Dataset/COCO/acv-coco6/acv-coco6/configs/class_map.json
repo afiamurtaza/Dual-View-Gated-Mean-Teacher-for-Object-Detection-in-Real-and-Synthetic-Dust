@@ -1,0 +1,11 @@
+{
+  "_comment": "Single source of truth for the six-class vocabulary. Used by COCO, XWOD and DAWN converters. project_id = category id in processed JSONs (1-6); model_index = contiguous index in the 6-class head (0-5); coco_id = original COCO category id; d2_coco80_index = Detectron2 contiguous index in the 80-class COCO head (verify against detectron2.data.datasets.builtin_meta before relying on it).",
+  "classes": [
+    {"name": "person",     "coco_id": 1, "project_id": 1, "model_index": 0, "d2_coco80_index": 0},
+    {"name": "car",        "coco_id": 3, "project_id": 2, "model_index": 1, "d2_coco80_index": 2},
+    {"name": "truck",      "coco_id": 8, "project_id": 3, "model_index": 2, "d2_coco80_index": 7},
+    {"name": "bus",        "coco_id": 6, "project_id": 4, "model_index": 3, "d2_coco80_index": 5},
+    {"name": "motorcycle", "coco_id": 4, "project_id": 5, "model_index": 4, "d2_coco80_index": 3},
+    {"name": "bicycle",    "coco_id": 2, "project_id": 6, "model_index": 5, "d2_coco80_index": 1}
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "train6": {
+    "source": "data/raw/coco/annotations/instances_train2017.json",
+    "images_in_source": 118287,
+    "images_kept": 19759,
+    "annotations_kept": 148754,
+    "non_rgb_images": 0,
+    "non_rgb_image_ids": [],
+    "image_check": false,
+    "drops": {
+      "boxes_too_small": 267,
+      "images_no_target": 48206,
+      "images_no_vehicle": 50322
+    },
+    "per_class": {
+      "person": {
+        "images": 13792,
+        "instances": 71523,
+        "crowd": 1503
+      },
+      "car": {
+        "images": 12251,
+        "instances": 43519,
+        "crowd": 334
+      },
+      "truck": {
+        "images": 6127,
+        "instances": 9970,
+        "crowd": 3
+      },
+      "bus": {
+        "images": 3952,
+        "instances": 6061,
+        "crowd": 8
+      },
+      "motorcycle": {
+        "images": 3502,
+        "instances": 8652,
+        "crowd": 71
+      },
+      "bicycle": {
+        "images": 3252,
+        "instances": 7053,
+        "crowd": 57
+      }
+    },
+    "options": {
+      "description": "COCO 2017 six-class subset (train6)",
+      "source_annotations": "data/raw/coco/annotations/instances_train2017.json",
+      "created": "2026-11-25T15:31:34+00:00",
+      "require_vehicle": true,
+      "min_side": 2.0,
+      "max_images": null,
+      "seed": 0
+    }
+  },
+  "val6_all": {
+    "source": "data/raw/coco/annotations/instances_val2017.json",
+    "images_in_source": 5000,
+    "images_kept": 2968,
+    "annotations_kept": 14312,
+    "non_rgb_images": 8,
+    "non_rgb_image_ids": [
+      24021,
+      61418,
+      141671,
+      205289,
+      209222,
+      274219,
+      353180,
+      431848
+    ],
+    "image_check": true,
+    "drops": {
+      "boxes_too_small": 11,
+      "images_no_target": 2032
+    },
+    "per_class": {
+      "person": {
+        "images": 2693,
+        "instances": 10766,
+        "crowd": 227
+      },
+      "car": {
+        "images": 535,
+        "instances": 1918,
+        "crowd": 14
+      },
+      "truck": {
+        "images": 250,
+        "instances": 414,
+        "crowd": 1
+      },
+      "bus": {
+        "images": 189,
+        "instances": 283,
+        "crowd": 2
+      },
+      "motorcycle": {
+        "images": 159,
+        "instances": 367,
+        "crowd": 4
+      },
+      "bicycle": {
+        "images": 149,
+        "instances": 314,
+        "crowd": 2
+      }
+    },
+    "options": {
+      "description": "COCO 2017 six-class subset (val6_all)",
+      "source_annotations": "data/raw/coco/annotations/instances_val2017.json",
+      "created": "2026-11-25T15:27:26+00:00",
+      "require_vehicle": false,
+      "min_side": 2.0,
+      "max_images": null,
+      "seed": 0
+    }
+  },
+  "splits": {
+    "seed": 0,
+    "ratios": {
+      "dev": 0.4,
+      "eval": 0.4,
+      "probe": 0.2
+    },
+    "pool_size": 234,
+    "screening_sha256": "4727a5798607d3ea1d6dd33229122e70b749ca8864c1481f39ba2d4e698593fe",
+    "splits": {
+      "dev": {
+        "images": 95,
+        "per_class": {
+          "person": {
+            "images": 67,
+            "instances": 376
+          },
+          "car": {
+            "images": 65,
+            "instances": 321
+          },
+          "truck": {
+            "images": 36,
+            "instances": 58
+          },
+          "bus": {
+            "images": 48,
+            "instances": 79
+          },
+          "motorcycle": {
+            "images": 16,
+            "instances": 47
+          },
+          "bicycle": {
+            "images": 14,
+            "instances": 25
+          }
+        }
+      },
+      "eval": {
+        "images": 92,
+        "per_class": {
+          "person": {
+            "images": 71,
+            "instances": 367
+          },
+          "car": {
+            "images": 66,
+            "instances": 303
+          },
+          "truck": {
+            "images": 37,
+            "instances": 63
+          },
+          "bus": {
+            "images": 48,
+            "instances": 73
+          },
+          "motorcycle": {
+            "images": 17,
+            "instances": 60
+          },
+          "bicycle": {
+            "images": 14,
+            "instances": 31
+          }
+        }
+      },
+      "probe": {
+        "images": 47,
+        "per_class": {
+          "person": {
+            "images": 30,
+            "instances": 137
+          },
+          "car": {
+            "images": 33,
+            "instances": 133
+          },
+          "truck": {
+            "images": 18,
+            "instances": 26
+          },
+          "bus": {
+            "images": 24,
+            "instances": 34
+          },
+          "motorcycle": {
+            "images": 8,
+            "instances": 42
+          },
+          "bicycle": {
+            "images": 7,
+            "instances": 13
+          }
+        }
+      }
+    }
+  }
+}
