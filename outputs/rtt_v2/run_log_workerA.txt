@@ -1,0 +1,41 @@
+C:\Users\ASUS\anaconda3\envs\adv_cv_project\lib\site-packages\detectron2\model_zoo\model_zoo.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+C:\Users\ASUS\anaconda3\envs\adv_cv_project\lib\site-packages\torch\functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\TensorShape.cpp:4319.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+W1128 13:25:32.895000 73304 site-packages\torch\fx\_symbolic_trace.py:52] is_fx_tracing will return true for both fx.symbolic_trace and torch.export. Please use is_fx_tracing_symbolic_tracing() for specifically fx.symbolic_trace or torch.compiler.is_compiling() for specifically torch.export/compile.
+RESULT rtt_enhance              moderate s2026 student=48.15 teacher=43.61 restored=58.16 pseudo=223 R@.7=0.343 ret=-3.13 325s
+RESULT rtt_shared               moderate s2026 student=49.39 teacher=44.15 restored=59.70 pseudo=237 R@.7=0.363 ret=-2.45 270s
+RESULT rtt_channel              moderate s2026 student=48.75 teacher=43.79 restored=59.81 pseudo=241 R@.7=0.370 ret=-4.81 355s
+RESULT rtt_channel_dtl0         moderate s2026 student=50.62 teacher=44.01 restored=60.57 pseudo=239 R@.7=0.367 ret=-5.50 647s
+RESULT rtt_channel_tint         moderate s2026 student=51.40 teacher=43.97 restored=60.07 pseudo=241 R@.7=0.368 ret=-5.21 1332s
+RESULT generic_ts               moderate s2027 student=43.13 teacher=42.35 restored=55.35 pseudo=165 R@.7=0.260 ret=-1.20 635s
+RESULT rtt_enhance              moderate s2027 student=48.75 teacher=43.16 restored=58.33 pseudo=221 R@.7=0.343 ret=-1.80 344s
+RESULT rtt_shared               moderate s2027 student=49.27 teacher=43.93 restored=59.70 pseudo=237 R@.7=0.363 ret=-2.53 535s
+RESULT rtt_channel              moderate s2027 student=49.39 teacher=43.46 restored=60.50 pseudo=240 R@.7=0.368 ret=-4.61 1232s
+RESULT rtt_channel_dtl0         moderate s2027 student=51.01 teacher=43.95 restored=60.83 pseudo=241 R@.7=0.368 ret=-5.62 781s
+RESULT rtt_channel_tint         moderate s2027 student=50.90 teacher=43.89 restored=61.04 pseudo=241 R@.7=0.368 ret=-4.03 223s
+RESULT generic_ts               moderate s2028 student=42.11 teacher=42.22 restored=55.76 pseudo=164 R@.7=0.256 ret=-1.95 89s
+RESULT rtt_enhance              moderate s2028 student=48.26 teacher=43.64 restored=57.54 pseudo=220 R@.7=0.343 ret=-0.98 97s
+RESULT rtt_shared               moderate s2028 student=49.14 teacher=43.70 restored=61.68 pseudo=238 R@.7=0.363 ret=-3.47 104s
+RESULT rtt_channel              moderate s2028 student=51.00 teacher=43.33 restored=61.46 pseudo=240 R@.7=0.368 ret=-4.93 91s
+RESULT rtt_channel_dtl0         moderate s2028 student=50.88 teacher=43.27 restored=61.28 pseudo=239 R@.7=0.368 ret=-5.08 116s
+RESULT rtt_channel_tint         moderate s2028 student=51.29 teacher=43.39 restored=61.27 pseudo=239 R@.7=0.368 ret=-4.65 143s
+RESULT generic_ts               mild     s2026 student=61.30 teacher=65.39 restored=67.49 pseudo=305 R@.7=0.461 ret=-2.02 91s
+RESULT rtt_enhance              mild     s2026 student=67.48 teacher=65.84 restored=67.78 pseudo=367 R@.7=0.523 ret=-2.13 95s
+RESULT rtt_shared               mild     s2026 student=65.96 teacher=66.00 restored=66.73 pseudo=344 R@.7=0.503 ret=-2.14 99s
+RESULT rtt_channel              mild     s2026 student=67.25 teacher=65.82 restored=67.91 pseudo=356 R@.7=0.518 ret=-0.98 91s
+RESULT rtt_channel_dtl0         mild     s2026 student=66.31 teacher=65.93 restored=68.86 pseudo=358 R@.7=0.520 ret=-1.67 111s
+RESULT rtt_channel_tint         mild     s2026 student=66.49 teacher=65.77 restored=68.07 pseudo=361 R@.7=0.525 ret=-2.90 116s
+RESULT generic_ts               mild     s2027 student=62.96 teacher=65.43 restored=68.34 pseudo=306 R@.7=0.461 ret=-3.29 87s
+RESULT rtt_enhance              mild     s2027 student=67.21 teacher=66.05 restored=69.26 pseudo=369 R@.7=0.528 ret=-2.59 96s
+RESULT rtt_shared               mild     s2027 student=65.82 teacher=65.80 restored=67.61 pseudo=345 R@.7=0.503 ret=-1.93 99s
+RESULT rtt_channel              mild     s2027 student=67.00 teacher=65.80 restored=68.94 pseudo=358 R@.7=0.522 ret=-1.10 93s
+RESULT rtt_channel_dtl0         mild     s2027 student=67.34 teacher=65.83 restored=70.22 pseudo=359 R@.7=0.523 ret=-2.18 114s
+RESULT rtt_channel_tint         mild     s2027 student=66.69 teacher=65.97 restored=70.26 pseudo=358 R@.7=0.520 ret=-0.79 117s
+RESULT generic_ts               mild     s2028 student=63.20 teacher=65.71 restored=68.12 pseudo=305 R@.7=0.461 ret=-2.35 87s
+RESULT rtt_enhance              mild     s2028 student=66.20 teacher=65.74 restored=69.18 pseudo=366 R@.7=0.523 ret=-1.38 96s
+RESULT rtt_shared               mild     s2028 student=65.40 teacher=65.67 restored=67.59 pseudo=345 R@.7=0.504 ret=-1.34 99s
+RESULT rtt_channel              mild     s2028 student=65.79 teacher=65.64 restored=69.95 pseudo=360 R@.7=0.523 ret=-3.31 95s
+RESULT rtt_channel_dtl0         mild     s2028 student=65.79 teacher=65.62 restored=69.83 pseudo=361 R@.7=0.523 ret=-3.65 111s
+RESULT rtt_channel_tint         mild     s2028 student=65.65 teacher=65.67 restored=69.84 pseudo=361 R@.7=0.523 ret=-2.23 116s
+Frozen dataset files unchanged: 1902

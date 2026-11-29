@@ -1,0 +1,7830 @@
+[
+  {
+    "source_group": "S0001",
+    "members": [
+      "dust_test_00001"
+    ],
+    "canonical_high_resolution": "dust_test_00001",
+    "canonical_preserve_holdout": "dust_test_00001",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0002",
+    "members": [
+      "dust_test_00002"
+    ],
+    "canonical_high_resolution": "dust_test_00002",
+    "canonical_preserve_holdout": "dust_test_00002",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0003",
+    "members": [
+      "dust_test_00003"
+    ],
+    "canonical_high_resolution": "dust_test_00003",
+    "canonical_preserve_holdout": "dust_test_00003",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0004",
+    "members": [
+      "dust_test_00004"
+    ],
+    "canonical_high_resolution": "dust_test_00004",
+    "canonical_preserve_holdout": "dust_test_00004",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0005",
+    "members": [
+      "dust_test_00005",
+      "dust_train_00012"
+    ],
+    "canonical_high_resolution": "dust_train_00012",
+    "canonical_preserve_holdout": "dust_test_00005",
+    "original_splits": [
+      "test",
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0006",
+    "members": [
+      "dust_test_00006"
+    ],
+    "canonical_high_resolution": "dust_test_00006",
+    "canonical_preserve_holdout": "dust_test_00006",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0007",
+    "members": [
+      "dust_test_00007"
+    ],
+    "canonical_high_resolution": "dust_test_00007",
+    "canonical_preserve_holdout": "dust_test_00007",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0008",
+    "members": [
+      "dust_test_00008"
+    ],
+    "canonical_high_resolution": "dust_test_00008",
+    "canonical_preserve_holdout": "dust_test_00008",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0009",
+    "members": [
+      "dust_test_00009",
+      "dust_train_00167",
+      "dust_train_00215"
+    ],
+    "canonical_high_resolution": "dust_train_00167",
+    "canonical_preserve_holdout": "dust_test_00009",
+    "original_splits": [
+      "test",
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0010",
+    "members": [
+      "dust_test_00010"
+    ],
+    "canonical_high_resolution": "dust_test_00010",
+    "canonical_preserve_holdout": "dust_test_00010",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0011",
+    "members": [
+      "dust_test_00011",
+      "dust_train_00003"
+    ],
+    "canonical_high_resolution": "dust_train_00003",
+    "canonical_preserve_holdout": "dust_test_00011",
+    "original_splits": [
+      "test",
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0012",
+    "members": [
+      "dust_test_00012",
+      "dust_train_00060",
+      "dust_train_00075",
+      "dust_train_00251"
+    ],
+    "canonical_high_resolution": "dust_train_00251",
+    "canonical_preserve_holdout": "dust_test_00012",
+    "original_splits": [
+      "test",
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0013",
+    "members": [
+      "dust_test_00013"
+    ],
+    "canonical_high_resolution": "dust_test_00013",
+    "canonical_preserve_holdout": "dust_test_00013",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0014",
+    "members": [
+      "dust_test_00014",
+      "dust_train_00117",
+      "dust_train_00138",
+      "dust_train_00145",
+      "dust_train_00223"
+    ],
+    "canonical_high_resolution": "dust_train_00117",
+    "canonical_preserve_holdout": "dust_test_00014",
+    "original_splits": [
+      "test",
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0015",
+    "members": [
+      "dust_test_00015"
+    ],
+    "canonical_high_resolution": "dust_test_00015",
+    "canonical_preserve_holdout": "dust_test_00015",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0016",
+    "members": [
+      "dust_test_00016",
+      "dust_train_00183"
+    ],
+    "canonical_high_resolution": "dust_train_00183",
+    "canonical_preserve_holdout": "dust_test_00016",
+    "original_splits": [
+      "test",
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0017",
+    "members": [
+      "dust_test_00017"
+    ],
+    "canonical_high_resolution": "dust_test_00017",
+    "canonical_preserve_holdout": "dust_test_00017",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0018",
+    "members": [
+      "dust_test_00018",
+      "dust_train_00200"
+    ],
+    "canonical_high_resolution": "dust_train_00200",
+    "canonical_preserve_holdout": "dust_test_00018",
+    "original_splits": [
+      "test",
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0019",
+    "members": [
+      "dust_test_00019"
+    ],
+    "canonical_high_resolution": "dust_test_00019",
+    "canonical_preserve_holdout": "dust_test_00019",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0020",
+    "members": [
+      "dust_test_00020"
+    ],
+    "canonical_high_resolution": "dust_test_00020",
+    "canonical_preserve_holdout": "dust_test_00020",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0021",
+    "members": [
+      "dust_test_00021",
+      "dust_train_00031"
+    ],
+    "canonical_high_resolution": "dust_test_00021",
+    "canonical_preserve_holdout": "dust_test_00021",
+    "original_splits": [
+      "test",
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0022",
+    "members": [
+      "dust_test_00022",
+      "dust_train_00033"
+    ],
+    "canonical_high_resolution": "dust_train_00033",
+    "canonical_preserve_holdout": "dust_test_00022",
+    "original_splits": [
+      "test",
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0023",
+    "members": [
+      "dust_test_00023",
+      "dust_train_00258",
+      "dust_train_00264"
+    ],
+    "canonical_high_resolution": "dust_test_00023",
+    "canonical_preserve_holdout": "dust_test_00023",
+    "original_splits": [
+      "test",
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0024",
+    "members": [
+      "dust_test_00024"
+    ],
+    "canonical_high_resolution": "dust_test_00024",
+    "canonical_preserve_holdout": "dust_test_00024",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0025",
+    "members": [
+      "dust_test_00025",
+      "dust_train_00219",
+      "dust_train_00232"
+    ],
+    "canonical_high_resolution": "dust_train_00232",
+    "canonical_preserve_holdout": "dust_test_00025",
+    "original_splits": [
+      "test",
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0026",
+    "members": [
+      "dust_test_00026",
+      "dust_train_00019",
+      "dust_train_00071"
+    ],
+    "canonical_high_resolution": "dust_train_00071",
+    "canonical_preserve_holdout": "dust_test_00026",
+    "original_splits": [
+      "test",
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0027",
+    "members": [
+      "dust_test_00027",
+      "dust_train_00079"
+    ],
+    "canonical_high_resolution": "dust_train_00079",
+    "canonical_preserve_holdout": "dust_test_00027",
+    "original_splits": [
+      "test",
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0028",
+    "members": [
+      "dust_test_00028",
+      "dust_train_00085",
+      "dust_train_00107",
+      "dust_train_00129",
+      "dust_train_00212"
+    ],
+    "canonical_high_resolution": "dust_train_00212",
+    "canonical_preserve_holdout": "dust_test_00028",
+    "original_splits": [
+      "test",
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0029",
+    "members": [
+      "dust_test_00029"
+    ],
+    "canonical_high_resolution": "dust_test_00029",
+    "canonical_preserve_holdout": "dust_test_00029",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0030",
+    "members": [
+      "dust_test_00030",
+      "dust_train_00099"
+    ],
+    "canonical_high_resolution": "dust_train_00099",
+    "canonical_preserve_holdout": "dust_test_00030",
+    "original_splits": [
+      "test",
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0031",
+    "members": [
+      "dust_test_00031"
+    ],
+    "canonical_high_resolution": "dust_test_00031",
+    "canonical_preserve_holdout": "dust_test_00031",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0032",
+    "members": [
+      "dust_test_00032",
+      "dust_train_00109"
+    ],
+    "canonical_high_resolution": "dust_train_00109",
+    "canonical_preserve_holdout": "dust_test_00032",
+    "original_splits": [
+      "test",
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0033",
+    "members": [
+      "dust_test_00033",
+      "dust_train_00124"
+    ],
+    "canonical_high_resolution": "dust_test_00033",
+    "canonical_preserve_holdout": "dust_test_00033",
+    "original_splits": [
+      "test",
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0034",
+    "members": [
+      "dust_test_00034",
+      "dust_train_00140",
+      "dust_train_00242"
+    ],
+    "canonical_high_resolution": "dust_train_00242",
+    "canonical_preserve_holdout": "dust_test_00034",
+    "original_splits": [
+      "test",
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0035",
+    "members": [
+      "dust_test_00035"
+    ],
+    "canonical_high_resolution": "dust_test_00035",
+    "canonical_preserve_holdout": "dust_test_00035",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0036",
+    "members": [
+      "dust_test_00036"
+    ],
+    "canonical_high_resolution": "dust_test_00036",
+    "canonical_preserve_holdout": "dust_test_00036",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0037",
+    "members": [
+      "dust_test_00037",
+      "dust_test_00139"
+    ],
+    "canonical_high_resolution": "dust_test_00037",
+    "canonical_preserve_holdout": "dust_test_00037",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0038",
+    "members": [
+      "dust_test_00038"
+    ],
+    "canonical_high_resolution": "dust_test_00038",
+    "canonical_preserve_holdout": "dust_test_00038",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0039",
+    "members": [
+      "dust_test_00039"
+    ],
+    "canonical_high_resolution": "dust_test_00039",
+    "canonical_preserve_holdout": "dust_test_00039",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0040",
+    "members": [
+      "dust_test_00040"
+    ],
+    "canonical_high_resolution": "dust_test_00040",
+    "canonical_preserve_holdout": "dust_test_00040",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0041",
+    "members": [
+      "dust_test_00041"
+    ],
+    "canonical_high_resolution": "dust_test_00041",
+    "canonical_preserve_holdout": "dust_test_00041",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0042",
+    "members": [
+      "dust_test_00042"
+    ],
+    "canonical_high_resolution": "dust_test_00042",
+    "canonical_preserve_holdout": "dust_test_00042",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0043",
+    "members": [
+      "dust_test_00043"
+    ],
+    "canonical_high_resolution": "dust_test_00043",
+    "canonical_preserve_holdout": "dust_test_00043",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0044",
+    "members": [
+      "dust_test_00044"
+    ],
+    "canonical_high_resolution": "dust_test_00044",
+    "canonical_preserve_holdout": "dust_test_00044",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0045",
+    "members": [
+      "dust_test_00045"
+    ],
+    "canonical_high_resolution": "dust_test_00045",
+    "canonical_preserve_holdout": "dust_test_00045",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0046",
+    "members": [
+      "dust_test_00046"
+    ],
+    "canonical_high_resolution": "dust_test_00046",
+    "canonical_preserve_holdout": "dust_test_00046",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0047",
+    "members": [
+      "dust_test_00047"
+    ],
+    "canonical_high_resolution": "dust_test_00047",
+    "canonical_preserve_holdout": "dust_test_00047",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0048",
+    "members": [
+      "dust_test_00048"
+    ],
+    "canonical_high_resolution": "dust_test_00048",
+    "canonical_preserve_holdout": "dust_test_00048",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0049",
+    "members": [
+      "dust_test_00049"
+    ],
+    "canonical_high_resolution": "dust_test_00049",
+    "canonical_preserve_holdout": "dust_test_00049",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0050",
+    "members": [
+      "dust_test_00050"
+    ],
+    "canonical_high_resolution": "dust_test_00050",
+    "canonical_preserve_holdout": "dust_test_00050",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0051",
+    "members": [
+      "dust_test_00051"
+    ],
+    "canonical_high_resolution": "dust_test_00051",
+    "canonical_preserve_holdout": "dust_test_00051",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0052",
+    "members": [
+      "dust_test_00052"
+    ],
+    "canonical_high_resolution": "dust_test_00052",
+    "canonical_preserve_holdout": "dust_test_00052",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0053",
+    "members": [
+      "dust_test_00053",
+      "dust_test_00064"
+    ],
+    "canonical_high_resolution": "dust_test_00053",
+    "canonical_preserve_holdout": "dust_test_00053",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0054",
+    "members": [
+      "dust_test_00054"
+    ],
+    "canonical_high_resolution": "dust_test_00054",
+    "canonical_preserve_holdout": "dust_test_00054",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0055",
+    "members": [
+      "dust_test_00055"
+    ],
+    "canonical_high_resolution": "dust_test_00055",
+    "canonical_preserve_holdout": "dust_test_00055",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0056",
+    "members": [
+      "dust_test_00056"
+    ],
+    "canonical_high_resolution": "dust_test_00056",
+    "canonical_preserve_holdout": "dust_test_00056",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0057",
+    "members": [
+      "dust_test_00057"
+    ],
+    "canonical_high_resolution": "dust_test_00057",
+    "canonical_preserve_holdout": "dust_test_00057",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0058",
+    "members": [
+      "dust_test_00058",
+      "dust_test_00082"
+    ],
+    "canonical_high_resolution": "dust_test_00058",
+    "canonical_preserve_holdout": "dust_test_00058",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0059",
+    "members": [
+      "dust_test_00059",
+      "dust_test_00081"
+    ],
+    "canonical_high_resolution": "dust_test_00059",
+    "canonical_preserve_holdout": "dust_test_00059",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0060",
+    "members": [
+      "dust_test_00060"
+    ],
+    "canonical_high_resolution": "dust_test_00060",
+    "canonical_preserve_holdout": "dust_test_00060",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0061",
+    "members": [
+      "dust_test_00061",
+      "dust_test_00080"
+    ],
+    "canonical_high_resolution": "dust_test_00061",
+    "canonical_preserve_holdout": "dust_test_00061",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0062",
+    "members": [
+      "dust_test_00062"
+    ],
+    "canonical_high_resolution": "dust_test_00062",
+    "canonical_preserve_holdout": "dust_test_00062",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0063",
+    "members": [
+      "dust_test_00063",
+      "dust_train_00254"
+    ],
+    "canonical_high_resolution": "dust_test_00063",
+    "canonical_preserve_holdout": "dust_test_00063",
+    "original_splits": [
+      "test",
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0064",
+    "members": [
+      "dust_test_00065",
+      "dust_test_00128"
+    ],
+    "canonical_high_resolution": "dust_test_00065",
+    "canonical_preserve_holdout": "dust_test_00065",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0065",
+    "members": [
+      "dust_test_00066"
+    ],
+    "canonical_high_resolution": "dust_test_00066",
+    "canonical_preserve_holdout": "dust_test_00066",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0066",
+    "members": [
+      "dust_test_00067",
+      "dust_test_00125",
+      "dust_test_00127"
+    ],
+    "canonical_high_resolution": "dust_test_00127",
+    "canonical_preserve_holdout": "dust_test_00127",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0067",
+    "members": [
+      "dust_test_00068"
+    ],
+    "canonical_high_resolution": "dust_test_00068",
+    "canonical_preserve_holdout": "dust_test_00068",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0068",
+    "members": [
+      "dust_test_00069"
+    ],
+    "canonical_high_resolution": "dust_test_00069",
+    "canonical_preserve_holdout": "dust_test_00069",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0069",
+    "members": [
+      "dust_test_00070",
+      "dust_test_00085"
+    ],
+    "canonical_high_resolution": "dust_test_00085",
+    "canonical_preserve_holdout": "dust_test_00085",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0070",
+    "members": [
+      "dust_test_00071"
+    ],
+    "canonical_high_resolution": "dust_test_00071",
+    "canonical_preserve_holdout": "dust_test_00071",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0071",
+    "members": [
+      "dust_test_00072"
+    ],
+    "canonical_high_resolution": "dust_test_00072",
+    "canonical_preserve_holdout": "dust_test_00072",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0072",
+    "members": [
+      "dust_test_00073"
+    ],
+    "canonical_high_resolution": "dust_test_00073",
+    "canonical_preserve_holdout": "dust_test_00073",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0073",
+    "members": [
+      "dust_test_00074"
+    ],
+    "canonical_high_resolution": "dust_test_00074",
+    "canonical_preserve_holdout": "dust_test_00074",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0074",
+    "members": [
+      "dust_test_00075"
+    ],
+    "canonical_high_resolution": "dust_test_00075",
+    "canonical_preserve_holdout": "dust_test_00075",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0075",
+    "members": [
+      "dust_test_00076"
+    ],
+    "canonical_high_resolution": "dust_test_00076",
+    "canonical_preserve_holdout": "dust_test_00076",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0076",
+    "members": [
+      "dust_test_00077"
+    ],
+    "canonical_high_resolution": "dust_test_00077",
+    "canonical_preserve_holdout": "dust_test_00077",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0077",
+    "members": [
+      "dust_test_00078"
+    ],
+    "canonical_high_resolution": "dust_test_00078",
+    "canonical_preserve_holdout": "dust_test_00078",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0078",
+    "members": [
+      "dust_test_00079"
+    ],
+    "canonical_high_resolution": "dust_test_00079",
+    "canonical_preserve_holdout": "dust_test_00079",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0079",
+    "members": [
+      "dust_test_00083"
+    ],
+    "canonical_high_resolution": "dust_test_00083",
+    "canonical_preserve_holdout": "dust_test_00083",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0080",
+    "members": [
+      "dust_test_00084",
+      "dust_test_00099"
+    ],
+    "canonical_high_resolution": "dust_test_00084",
+    "canonical_preserve_holdout": "dust_test_00084",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0081",
+    "members": [
+      "dust_test_00086"
+    ],
+    "canonical_high_resolution": "dust_test_00086",
+    "canonical_preserve_holdout": "dust_test_00086",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0082",
+    "members": [
+      "dust_test_00087"
+    ],
+    "canonical_high_resolution": "dust_test_00087",
+    "canonical_preserve_holdout": "dust_test_00087",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0083",
+    "members": [
+      "dust_test_00088"
+    ],
+    "canonical_high_resolution": "dust_test_00088",
+    "canonical_preserve_holdout": "dust_test_00088",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "uncertain_mixed"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0084",
+    "members": [
+      "dust_test_00089"
+    ],
+    "canonical_high_resolution": "dust_test_00089",
+    "canonical_preserve_holdout": "dust_test_00089",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0085",
+    "members": [
+      "dust_test_00090"
+    ],
+    "canonical_high_resolution": "dust_test_00090",
+    "canonical_preserve_holdout": "dust_test_00090",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0086",
+    "members": [
+      "dust_test_00091",
+      "dust_test_00105",
+      "dust_test_00141"
+    ],
+    "canonical_high_resolution": "dust_test_00091",
+    "canonical_preserve_holdout": "dust_test_00091",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0087",
+    "members": [
+      "dust_test_00092"
+    ],
+    "canonical_high_resolution": "dust_test_00092",
+    "canonical_preserve_holdout": "dust_test_00092",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0088",
+    "members": [
+      "dust_test_00093"
+    ],
+    "canonical_high_resolution": "dust_test_00093",
+    "canonical_preserve_holdout": "dust_test_00093",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0089",
+    "members": [
+      "dust_test_00094",
+      "dust_test_00113"
+    ],
+    "canonical_high_resolution": "dust_test_00094",
+    "canonical_preserve_holdout": "dust_test_00094",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0090",
+    "members": [
+      "dust_test_00095",
+      "dust_test_00109"
+    ],
+    "canonical_high_resolution": "dust_test_00109",
+    "canonical_preserve_holdout": "dust_test_00109",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0091",
+    "members": [
+      "dust_test_00096",
+      "dust_test_00132"
+    ],
+    "canonical_high_resolution": "dust_test_00096",
+    "canonical_preserve_holdout": "dust_test_00096",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0092",
+    "members": [
+      "dust_test_00097"
+    ],
+    "canonical_high_resolution": "dust_test_00097",
+    "canonical_preserve_holdout": "dust_test_00097",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0093",
+    "members": [
+      "dust_test_00098",
+      "dust_train_00263"
+    ],
+    "canonical_high_resolution": "dust_test_00098",
+    "canonical_preserve_holdout": "dust_test_00098",
+    "original_splits": [
+      "test",
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0094",
+    "members": [
+      "dust_test_00100",
+      "dust_test_00115"
+    ],
+    "canonical_high_resolution": "dust_test_00100",
+    "canonical_preserve_holdout": "dust_test_00100",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0095",
+    "members": [
+      "dust_test_00101"
+    ],
+    "canonical_high_resolution": "dust_test_00101",
+    "canonical_preserve_holdout": "dust_test_00101",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0096",
+    "members": [
+      "dust_test_00102"
+    ],
+    "canonical_high_resolution": "dust_test_00102",
+    "canonical_preserve_holdout": "dust_test_00102",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0097",
+    "members": [
+      "dust_test_00103"
+    ],
+    "canonical_high_resolution": "dust_test_00103",
+    "canonical_preserve_holdout": "dust_test_00103",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0098",
+    "members": [
+      "dust_test_00104"
+    ],
+    "canonical_high_resolution": "dust_test_00104",
+    "canonical_preserve_holdout": "dust_test_00104",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0099",
+    "members": [
+      "dust_test_00106"
+    ],
+    "canonical_high_resolution": "dust_test_00106",
+    "canonical_preserve_holdout": "dust_test_00106",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0100",
+    "members": [
+      "dust_test_00107"
+    ],
+    "canonical_high_resolution": "dust_test_00107",
+    "canonical_preserve_holdout": "dust_test_00107",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0101",
+    "members": [
+      "dust_test_00108"
+    ],
+    "canonical_high_resolution": "dust_test_00108",
+    "canonical_preserve_holdout": "dust_test_00108",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0102",
+    "members": [
+      "dust_test_00110"
+    ],
+    "canonical_high_resolution": "dust_test_00110",
+    "canonical_preserve_holdout": "dust_test_00110",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0103",
+    "members": [
+      "dust_test_00111"
+    ],
+    "canonical_high_resolution": "dust_test_00111",
+    "canonical_preserve_holdout": "dust_test_00111",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0104",
+    "members": [
+      "dust_test_00112"
+    ],
+    "canonical_high_resolution": "dust_test_00112",
+    "canonical_preserve_holdout": "dust_test_00112",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0105",
+    "members": [
+      "dust_test_00114"
+    ],
+    "canonical_high_resolution": "dust_test_00114",
+    "canonical_preserve_holdout": "dust_test_00114",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0106",
+    "members": [
+      "dust_test_00116"
+    ],
+    "canonical_high_resolution": "dust_test_00116",
+    "canonical_preserve_holdout": "dust_test_00116",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0107",
+    "members": [
+      "dust_test_00117"
+    ],
+    "canonical_high_resolution": "dust_test_00117",
+    "canonical_preserve_holdout": "dust_test_00117",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0108",
+    "members": [
+      "dust_test_00118"
+    ],
+    "canonical_high_resolution": "dust_test_00118",
+    "canonical_preserve_holdout": "dust_test_00118",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "uncertain_mixed"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0109",
+    "members": [
+      "dust_test_00119"
+    ],
+    "canonical_high_resolution": "dust_test_00119",
+    "canonical_preserve_holdout": "dust_test_00119",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0110",
+    "members": [
+      "dust_test_00120"
+    ],
+    "canonical_high_resolution": "dust_test_00120",
+    "canonical_preserve_holdout": "dust_test_00120",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0111",
+    "members": [
+      "dust_test_00121"
+    ],
+    "canonical_high_resolution": "dust_test_00121",
+    "canonical_preserve_holdout": "dust_test_00121",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0112",
+    "members": [
+      "dust_test_00122"
+    ],
+    "canonical_high_resolution": "dust_test_00122",
+    "canonical_preserve_holdout": "dust_test_00122",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0113",
+    "members": [
+      "dust_test_00123"
+    ],
+    "canonical_high_resolution": "dust_test_00123",
+    "canonical_preserve_holdout": "dust_test_00123",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0114",
+    "members": [
+      "dust_test_00124",
+      "dust_test_00129",
+      "dust_test_00135"
+    ],
+    "canonical_high_resolution": "dust_test_00124",
+    "canonical_preserve_holdout": "dust_test_00124",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0115",
+    "members": [
+      "dust_test_00126"
+    ],
+    "canonical_high_resolution": "dust_test_00126",
+    "canonical_preserve_holdout": "dust_test_00126",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0116",
+    "members": [
+      "dust_test_00130"
+    ],
+    "canonical_high_resolution": "dust_test_00130",
+    "canonical_preserve_holdout": "dust_test_00130",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0117",
+    "members": [
+      "dust_test_00131"
+    ],
+    "canonical_high_resolution": "dust_test_00131",
+    "canonical_preserve_holdout": "dust_test_00131",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "uncertain_mixed"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0118",
+    "members": [
+      "dust_test_00133"
+    ],
+    "canonical_high_resolution": "dust_test_00133",
+    "canonical_preserve_holdout": "dust_test_00133",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0119",
+    "members": [
+      "dust_test_00134"
+    ],
+    "canonical_high_resolution": "dust_test_00134",
+    "canonical_preserve_holdout": "dust_test_00134",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0120",
+    "members": [
+      "dust_test_00136"
+    ],
+    "canonical_high_resolution": "dust_test_00136",
+    "canonical_preserve_holdout": "dust_test_00136",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0121",
+    "members": [
+      "dust_test_00137"
+    ],
+    "canonical_high_resolution": "dust_test_00137",
+    "canonical_preserve_holdout": "dust_test_00137",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0122",
+    "members": [
+      "dust_test_00138"
+    ],
+    "canonical_high_resolution": "dust_test_00138",
+    "canonical_preserve_holdout": "dust_test_00138",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0123",
+    "members": [
+      "dust_test_00140"
+    ],
+    "canonical_high_resolution": "dust_test_00140",
+    "canonical_preserve_holdout": "dust_test_00140",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0124",
+    "members": [
+      "dust_test_00142",
+      "dust_test_00144"
+    ],
+    "canonical_high_resolution": "dust_test_00142",
+    "canonical_preserve_holdout": "dust_test_00142",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0125",
+    "members": [
+      "dust_test_00143"
+    ],
+    "canonical_high_resolution": "dust_test_00143",
+    "canonical_preserve_holdout": "dust_test_00143",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0126",
+    "members": [
+      "dust_test_00145"
+    ],
+    "canonical_high_resolution": "dust_test_00145",
+    "canonical_preserve_holdout": "dust_test_00145",
+    "original_splits": [
+      "test"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0127",
+    "members": [
+      "dust_train_00001"
+    ],
+    "canonical_high_resolution": "dust_train_00001",
+    "canonical_preserve_holdout": "dust_train_00001",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0128",
+    "members": [
+      "dust_train_00002"
+    ],
+    "canonical_high_resolution": "dust_train_00002",
+    "canonical_preserve_holdout": "dust_train_00002",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0129",
+    "members": [
+      "dust_train_00004"
+    ],
+    "canonical_high_resolution": "dust_train_00004",
+    "canonical_preserve_holdout": "dust_train_00004",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0130",
+    "members": [
+      "dust_train_00005",
+      "dust_train_00040"
+    ],
+    "canonical_high_resolution": "dust_train_00040",
+    "canonical_preserve_holdout": "dust_train_00040",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0131",
+    "members": [
+      "dust_train_00006",
+      "dust_train_00055"
+    ],
+    "canonical_high_resolution": "dust_train_00006",
+    "canonical_preserve_holdout": "dust_train_00006",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0132",
+    "members": [
+      "dust_train_00007"
+    ],
+    "canonical_high_resolution": "dust_train_00007",
+    "canonical_preserve_holdout": "dust_train_00007",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0133",
+    "members": [
+      "dust_train_00008",
+      "dust_train_00208"
+    ],
+    "canonical_high_resolution": "dust_train_00008",
+    "canonical_preserve_holdout": "dust_train_00008",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0134",
+    "members": [
+      "dust_train_00009"
+    ],
+    "canonical_high_resolution": "dust_train_00009",
+    "canonical_preserve_holdout": "dust_train_00009",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0135",
+    "members": [
+      "dust_train_00010"
+    ],
+    "canonical_high_resolution": "dust_train_00010",
+    "canonical_preserve_holdout": "dust_train_00010",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0136",
+    "members": [
+      "dust_train_00011",
+      "dust_train_00057"
+    ],
+    "canonical_high_resolution": "dust_train_00011",
+    "canonical_preserve_holdout": "dust_train_00011",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0137",
+    "members": [
+      "dust_train_00013",
+      "dust_train_00217"
+    ],
+    "canonical_high_resolution": "dust_train_00013",
+    "canonical_preserve_holdout": "dust_train_00013",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0138",
+    "members": [
+      "dust_train_00014",
+      "dust_train_00070",
+      "dust_train_00224",
+      "dust_train_00231"
+    ],
+    "canonical_high_resolution": "dust_train_00231",
+    "canonical_preserve_holdout": "dust_train_00231",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0139",
+    "members": [
+      "dust_train_00015"
+    ],
+    "canonical_high_resolution": "dust_train_00015",
+    "canonical_preserve_holdout": "dust_train_00015",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0140",
+    "members": [
+      "dust_train_00016"
+    ],
+    "canonical_high_resolution": "dust_train_00016",
+    "canonical_preserve_holdout": "dust_train_00016",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0141",
+    "members": [
+      "dust_train_00017"
+    ],
+    "canonical_high_resolution": "dust_train_00017",
+    "canonical_preserve_holdout": "dust_train_00017",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0142",
+    "members": [
+      "dust_train_00018",
+      "dust_train_00024",
+      "dust_train_00066",
+      "dust_train_00221"
+    ],
+    "canonical_high_resolution": "dust_train_00018",
+    "canonical_preserve_holdout": "dust_train_00018",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0143",
+    "members": [
+      "dust_train_00020"
+    ],
+    "canonical_high_resolution": "dust_train_00020",
+    "canonical_preserve_holdout": "dust_train_00020",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0144",
+    "members": [
+      "dust_train_00021"
+    ],
+    "canonical_high_resolution": "dust_train_00021",
+    "canonical_preserve_holdout": "dust_train_00021",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0145",
+    "members": [
+      "dust_train_00022"
+    ],
+    "canonical_high_resolution": "dust_train_00022",
+    "canonical_preserve_holdout": "dust_train_00022",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0146",
+    "members": [
+      "dust_train_00023"
+    ],
+    "canonical_high_resolution": "dust_train_00023",
+    "canonical_preserve_holdout": "dust_train_00023",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0147",
+    "members": [
+      "dust_train_00025",
+      "dust_train_00080"
+    ],
+    "canonical_high_resolution": "dust_train_00025",
+    "canonical_preserve_holdout": "dust_train_00025",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0148",
+    "members": [
+      "dust_train_00026"
+    ],
+    "canonical_high_resolution": "dust_train_00026",
+    "canonical_preserve_holdout": "dust_train_00026",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0149",
+    "members": [
+      "dust_train_00027",
+      "dust_train_00067",
+      "dust_train_00222"
+    ],
+    "canonical_high_resolution": "dust_train_00027",
+    "canonical_preserve_holdout": "dust_train_00027",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0150",
+    "members": [
+      "dust_train_00028"
+    ],
+    "canonical_high_resolution": "dust_train_00028",
+    "canonical_preserve_holdout": "dust_train_00028",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0151",
+    "members": [
+      "dust_train_00029"
+    ],
+    "canonical_high_resolution": "dust_train_00029",
+    "canonical_preserve_holdout": "dust_train_00029",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0152",
+    "members": [
+      "dust_train_00030"
+    ],
+    "canonical_high_resolution": "dust_train_00030",
+    "canonical_preserve_holdout": "dust_train_00030",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0153",
+    "members": [
+      "dust_train_00032"
+    ],
+    "canonical_high_resolution": "dust_train_00032",
+    "canonical_preserve_holdout": "dust_train_00032",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0154",
+    "members": [
+      "dust_train_00034"
+    ],
+    "canonical_high_resolution": "dust_train_00034",
+    "canonical_preserve_holdout": "dust_train_00034",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0155",
+    "members": [
+      "dust_train_00035"
+    ],
+    "canonical_high_resolution": "dust_train_00035",
+    "canonical_preserve_holdout": "dust_train_00035",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0156",
+    "members": [
+      "dust_train_00036"
+    ],
+    "canonical_high_resolution": "dust_train_00036",
+    "canonical_preserve_holdout": "dust_train_00036",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0157",
+    "members": [
+      "dust_train_00037"
+    ],
+    "canonical_high_resolution": "dust_train_00037",
+    "canonical_preserve_holdout": "dust_train_00037",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0158",
+    "members": [
+      "dust_train_00038"
+    ],
+    "canonical_high_resolution": "dust_train_00038",
+    "canonical_preserve_holdout": "dust_train_00038",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0159",
+    "members": [
+      "dust_train_00039",
+      "dust_train_00082"
+    ],
+    "canonical_high_resolution": "dust_train_00039",
+    "canonical_preserve_holdout": "dust_train_00039",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0160",
+    "members": [
+      "dust_train_00041",
+      "dust_train_00193"
+    ],
+    "canonical_high_resolution": "dust_train_00041",
+    "canonical_preserve_holdout": "dust_train_00041",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0161",
+    "members": [
+      "dust_train_00042",
+      "dust_train_00181",
+      "dust_train_00227"
+    ],
+    "canonical_high_resolution": "dust_train_00042",
+    "canonical_preserve_holdout": "dust_train_00042",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0162",
+    "members": [
+      "dust_train_00043"
+    ],
+    "canonical_high_resolution": "dust_train_00043",
+    "canonical_preserve_holdout": "dust_train_00043",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0163",
+    "members": [
+      "dust_train_00044"
+    ],
+    "canonical_high_resolution": "dust_train_00044",
+    "canonical_preserve_holdout": "dust_train_00044",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0164",
+    "members": [
+      "dust_train_00045"
+    ],
+    "canonical_high_resolution": "dust_train_00045",
+    "canonical_preserve_holdout": "dust_train_00045",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0165",
+    "members": [
+      "dust_train_00046",
+      "dust_train_00218"
+    ],
+    "canonical_high_resolution": "dust_train_00046",
+    "canonical_preserve_holdout": "dust_train_00046",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0166",
+    "members": [
+      "dust_train_00047"
+    ],
+    "canonical_high_resolution": "dust_train_00047",
+    "canonical_preserve_holdout": "dust_train_00047",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0167",
+    "members": [
+      "dust_train_00048"
+    ],
+    "canonical_high_resolution": "dust_train_00048",
+    "canonical_preserve_holdout": "dust_train_00048",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0168",
+    "members": [
+      "dust_train_00049"
+    ],
+    "canonical_high_resolution": "dust_train_00049",
+    "canonical_preserve_holdout": "dust_train_00049",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0169",
+    "members": [
+      "dust_train_00050",
+      "dust_train_00230"
+    ],
+    "canonical_high_resolution": "dust_train_00050",
+    "canonical_preserve_holdout": "dust_train_00050",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0170",
+    "members": [
+      "dust_train_00051",
+      "dust_train_00213"
+    ],
+    "canonical_high_resolution": "dust_train_00051",
+    "canonical_preserve_holdout": "dust_train_00051",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0171",
+    "members": [
+      "dust_train_00052",
+      "dust_train_00229"
+    ],
+    "canonical_high_resolution": "dust_train_00052",
+    "canonical_preserve_holdout": "dust_train_00052",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0172",
+    "members": [
+      "dust_train_00053"
+    ],
+    "canonical_high_resolution": "dust_train_00053",
+    "canonical_preserve_holdout": "dust_train_00053",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0173",
+    "members": [
+      "dust_train_00054",
+      "dust_train_00118",
+      "dust_train_00214"
+    ],
+    "canonical_high_resolution": "dust_train_00054",
+    "canonical_preserve_holdout": "dust_train_00054",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0174",
+    "members": [
+      "dust_train_00056",
+      "dust_train_00216"
+    ],
+    "canonical_high_resolution": "dust_train_00056",
+    "canonical_preserve_holdout": "dust_train_00056",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0175",
+    "members": [
+      "dust_train_00058"
+    ],
+    "canonical_high_resolution": "dust_train_00058",
+    "canonical_preserve_holdout": "dust_train_00058",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0176",
+    "members": [
+      "dust_train_00059"
+    ],
+    "canonical_high_resolution": "dust_train_00059",
+    "canonical_preserve_holdout": "dust_train_00059",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0177",
+    "members": [
+      "dust_train_00061",
+      "dust_train_00103"
+    ],
+    "canonical_high_resolution": "dust_train_00103",
+    "canonical_preserve_holdout": "dust_train_00103",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0178",
+    "members": [
+      "dust_train_00062",
+      "dust_train_00106"
+    ],
+    "canonical_high_resolution": "dust_train_00062",
+    "canonical_preserve_holdout": "dust_train_00062",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "uncertain_mixed"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0179",
+    "members": [
+      "dust_train_00063",
+      "dust_train_00068"
+    ],
+    "canonical_high_resolution": "dust_train_00063",
+    "canonical_preserve_holdout": "dust_train_00063",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0180",
+    "members": [
+      "dust_train_00064",
+      "dust_train_00220"
+    ],
+    "canonical_high_resolution": "dust_train_00064",
+    "canonical_preserve_holdout": "dust_train_00064",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0181",
+    "members": [
+      "dust_train_00065",
+      "dust_train_00132"
+    ],
+    "canonical_high_resolution": "dust_train_00065",
+    "canonical_preserve_holdout": "dust_train_00065",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0182",
+    "members": [
+      "dust_train_00069",
+      "dust_train_00225"
+    ],
+    "canonical_high_resolution": "dust_train_00069",
+    "canonical_preserve_holdout": "dust_train_00069",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0183",
+    "members": [
+      "dust_train_00072"
+    ],
+    "canonical_high_resolution": "dust_train_00072",
+    "canonical_preserve_holdout": "dust_train_00072",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0184",
+    "members": [
+      "dust_train_00073",
+      "dust_train_00076",
+      "dust_train_00078"
+    ],
+    "canonical_high_resolution": "dust_train_00073",
+    "canonical_preserve_holdout": "dust_train_00073",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0185",
+    "members": [
+      "dust_train_00074",
+      "dust_train_00083"
+    ],
+    "canonical_high_resolution": "dust_train_00074",
+    "canonical_preserve_holdout": "dust_train_00074",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0186",
+    "members": [
+      "dust_train_00077"
+    ],
+    "canonical_high_resolution": "dust_train_00077",
+    "canonical_preserve_holdout": "dust_train_00077",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0187",
+    "members": [
+      "dust_train_00081"
+    ],
+    "canonical_high_resolution": "dust_train_00081",
+    "canonical_preserve_holdout": "dust_train_00081",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0188",
+    "members": [
+      "dust_train_00084"
+    ],
+    "canonical_high_resolution": "dust_train_00084",
+    "canonical_preserve_holdout": "dust_train_00084",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0189",
+    "members": [
+      "dust_train_00086"
+    ],
+    "canonical_high_resolution": "dust_train_00086",
+    "canonical_preserve_holdout": "dust_train_00086",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "uncertain_mixed"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0190",
+    "members": [
+      "dust_train_00087"
+    ],
+    "canonical_high_resolution": "dust_train_00087",
+    "canonical_preserve_holdout": "dust_train_00087",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0191",
+    "members": [
+      "dust_train_00088"
+    ],
+    "canonical_high_resolution": "dust_train_00088",
+    "canonical_preserve_holdout": "dust_train_00088",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0192",
+    "members": [
+      "dust_train_00089"
+    ],
+    "canonical_high_resolution": "dust_train_00089",
+    "canonical_preserve_holdout": "dust_train_00089",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0193",
+    "members": [
+      "dust_train_00090",
+      "dust_train_00228"
+    ],
+    "canonical_high_resolution": "dust_train_00090",
+    "canonical_preserve_holdout": "dust_train_00090",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0194",
+    "members": [
+      "dust_train_00091"
+    ],
+    "canonical_high_resolution": "dust_train_00091",
+    "canonical_preserve_holdout": "dust_train_00091",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0195",
+    "members": [
+      "dust_train_00092"
+    ],
+    "canonical_high_resolution": "dust_train_00092",
+    "canonical_preserve_holdout": "dust_train_00092",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0196",
+    "members": [
+      "dust_train_00093"
+    ],
+    "canonical_high_resolution": "dust_train_00093",
+    "canonical_preserve_holdout": "dust_train_00093",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0197",
+    "members": [
+      "dust_train_00094"
+    ],
+    "canonical_high_resolution": "dust_train_00094",
+    "canonical_preserve_holdout": "dust_train_00094",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0198",
+    "members": [
+      "dust_train_00095",
+      "dust_train_00128",
+      "dust_train_00166"
+    ],
+    "canonical_high_resolution": "dust_train_00166",
+    "canonical_preserve_holdout": "dust_train_00166",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0199",
+    "members": [
+      "dust_train_00096"
+    ],
+    "canonical_high_resolution": "dust_train_00096",
+    "canonical_preserve_holdout": "dust_train_00096",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0200",
+    "members": [
+      "dust_train_00097"
+    ],
+    "canonical_high_resolution": "dust_train_00097",
+    "canonical_preserve_holdout": "dust_train_00097",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0201",
+    "members": [
+      "dust_train_00098"
+    ],
+    "canonical_high_resolution": "dust_train_00098",
+    "canonical_preserve_holdout": "dust_train_00098",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0202",
+    "members": [
+      "dust_train_00100"
+    ],
+    "canonical_high_resolution": "dust_train_00100",
+    "canonical_preserve_holdout": "dust_train_00100",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0203",
+    "members": [
+      "dust_train_00101"
+    ],
+    "canonical_high_resolution": "dust_train_00101",
+    "canonical_preserve_holdout": "dust_train_00101",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0204",
+    "members": [
+      "dust_train_00102"
+    ],
+    "canonical_high_resolution": "dust_train_00102",
+    "canonical_preserve_holdout": "dust_train_00102",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0205",
+    "members": [
+      "dust_train_00104",
+      "dust_train_00153"
+    ],
+    "canonical_high_resolution": "dust_train_00104",
+    "canonical_preserve_holdout": "dust_train_00104",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0206",
+    "members": [
+      "dust_train_00105"
+    ],
+    "canonical_high_resolution": "dust_train_00105",
+    "canonical_preserve_holdout": "dust_train_00105",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0207",
+    "members": [
+      "dust_train_00108"
+    ],
+    "canonical_high_resolution": "dust_train_00108",
+    "canonical_preserve_holdout": "dust_train_00108",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0208",
+    "members": [
+      "dust_train_00110"
+    ],
+    "canonical_high_resolution": "dust_train_00110",
+    "canonical_preserve_holdout": "dust_train_00110",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0209",
+    "members": [
+      "dust_train_00111"
+    ],
+    "canonical_high_resolution": "dust_train_00111",
+    "canonical_preserve_holdout": "dust_train_00111",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0210",
+    "members": [
+      "dust_train_00112"
+    ],
+    "canonical_high_resolution": "dust_train_00112",
+    "canonical_preserve_holdout": "dust_train_00112",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0211",
+    "members": [
+      "dust_train_00113"
+    ],
+    "canonical_high_resolution": "dust_train_00113",
+    "canonical_preserve_holdout": "dust_train_00113",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0212",
+    "members": [
+      "dust_train_00114",
+      "dust_train_00121"
+    ],
+    "canonical_high_resolution": "dust_train_00121",
+    "canonical_preserve_holdout": "dust_train_00121",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0213",
+    "members": [
+      "dust_train_00115"
+    ],
+    "canonical_high_resolution": "dust_train_00115",
+    "canonical_preserve_holdout": "dust_train_00115",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0214",
+    "members": [
+      "dust_train_00116"
+    ],
+    "canonical_high_resolution": "dust_train_00116",
+    "canonical_preserve_holdout": "dust_train_00116",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0215",
+    "members": [
+      "dust_train_00119"
+    ],
+    "canonical_high_resolution": "dust_train_00119",
+    "canonical_preserve_holdout": "dust_train_00119",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0216",
+    "members": [
+      "dust_train_00120",
+      "dust_train_00211"
+    ],
+    "canonical_high_resolution": "dust_train_00120",
+    "canonical_preserve_holdout": "dust_train_00120",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0217",
+    "members": [
+      "dust_train_00122"
+    ],
+    "canonical_high_resolution": "dust_train_00122",
+    "canonical_preserve_holdout": "dust_train_00122",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0218",
+    "members": [
+      "dust_train_00123"
+    ],
+    "canonical_high_resolution": "dust_train_00123",
+    "canonical_preserve_holdout": "dust_train_00123",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0219",
+    "members": [
+      "dust_train_00125"
+    ],
+    "canonical_high_resolution": "dust_train_00125",
+    "canonical_preserve_holdout": "dust_train_00125",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0220",
+    "members": [
+      "dust_train_00126"
+    ],
+    "canonical_high_resolution": "dust_train_00126",
+    "canonical_preserve_holdout": "dust_train_00126",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0221",
+    "members": [
+      "dust_train_00127"
+    ],
+    "canonical_high_resolution": "dust_train_00127",
+    "canonical_preserve_holdout": "dust_train_00127",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0222",
+    "members": [
+      "dust_train_00130",
+      "dust_train_00169"
+    ],
+    "canonical_high_resolution": "dust_train_00130",
+    "canonical_preserve_holdout": "dust_train_00130",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0223",
+    "members": [
+      "dust_train_00131",
+      "dust_train_00226"
+    ],
+    "canonical_high_resolution": "dust_train_00131",
+    "canonical_preserve_holdout": "dust_train_00131",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0224",
+    "members": [
+      "dust_train_00133"
+    ],
+    "canonical_high_resolution": "dust_train_00133",
+    "canonical_preserve_holdout": "dust_train_00133",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0225",
+    "members": [
+      "dust_train_00134"
+    ],
+    "canonical_high_resolution": "dust_train_00134",
+    "canonical_preserve_holdout": "dust_train_00134",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0226",
+    "members": [
+      "dust_train_00135"
+    ],
+    "canonical_high_resolution": "dust_train_00135",
+    "canonical_preserve_holdout": "dust_train_00135",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0227",
+    "members": [
+      "dust_train_00136"
+    ],
+    "canonical_high_resolution": "dust_train_00136",
+    "canonical_preserve_holdout": "dust_train_00136",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0228",
+    "members": [
+      "dust_train_00137"
+    ],
+    "canonical_high_resolution": "dust_train_00137",
+    "canonical_preserve_holdout": "dust_train_00137",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0229",
+    "members": [
+      "dust_train_00139"
+    ],
+    "canonical_high_resolution": "dust_train_00139",
+    "canonical_preserve_holdout": "dust_train_00139",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0230",
+    "members": [
+      "dust_train_00141"
+    ],
+    "canonical_high_resolution": "dust_train_00141",
+    "canonical_preserve_holdout": "dust_train_00141",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0231",
+    "members": [
+      "dust_train_00142"
+    ],
+    "canonical_high_resolution": "dust_train_00142",
+    "canonical_preserve_holdout": "dust_train_00142",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0232",
+    "members": [
+      "dust_train_00143"
+    ],
+    "canonical_high_resolution": "dust_train_00143",
+    "canonical_preserve_holdout": "dust_train_00143",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0233",
+    "members": [
+      "dust_train_00144"
+    ],
+    "canonical_high_resolution": "dust_train_00144",
+    "canonical_preserve_holdout": "dust_train_00144",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0234",
+    "members": [
+      "dust_train_00146"
+    ],
+    "canonical_high_resolution": "dust_train_00146",
+    "canonical_preserve_holdout": "dust_train_00146",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0235",
+    "members": [
+      "dust_train_00147"
+    ],
+    "canonical_high_resolution": "dust_train_00147",
+    "canonical_preserve_holdout": "dust_train_00147",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0236",
+    "members": [
+      "dust_train_00148",
+      "dust_train_00191"
+    ],
+    "canonical_high_resolution": "dust_train_00191",
+    "canonical_preserve_holdout": "dust_train_00191",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0237",
+    "members": [
+      "dust_train_00149"
+    ],
+    "canonical_high_resolution": "dust_train_00149",
+    "canonical_preserve_holdout": "dust_train_00149",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0238",
+    "members": [
+      "dust_train_00150"
+    ],
+    "canonical_high_resolution": "dust_train_00150",
+    "canonical_preserve_holdout": "dust_train_00150",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0239",
+    "members": [
+      "dust_train_00151",
+      "dust_train_00192"
+    ],
+    "canonical_high_resolution": "dust_train_00151",
+    "canonical_preserve_holdout": "dust_train_00151",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0240",
+    "members": [
+      "dust_train_00152",
+      "dust_train_00158"
+    ],
+    "canonical_high_resolution": "dust_train_00152",
+    "canonical_preserve_holdout": "dust_train_00152",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0241",
+    "members": [
+      "dust_train_00154"
+    ],
+    "canonical_high_resolution": "dust_train_00154",
+    "canonical_preserve_holdout": "dust_train_00154",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0242",
+    "members": [
+      "dust_train_00155"
+    ],
+    "canonical_high_resolution": "dust_train_00155",
+    "canonical_preserve_holdout": "dust_train_00155",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0243",
+    "members": [
+      "dust_train_00156"
+    ],
+    "canonical_high_resolution": "dust_train_00156",
+    "canonical_preserve_holdout": "dust_train_00156",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0244",
+    "members": [
+      "dust_train_00157",
+      "dust_train_00160"
+    ],
+    "canonical_high_resolution": "dust_train_00157",
+    "canonical_preserve_holdout": "dust_train_00157",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0245",
+    "members": [
+      "dust_train_00159"
+    ],
+    "canonical_high_resolution": "dust_train_00159",
+    "canonical_preserve_holdout": "dust_train_00159",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0246",
+    "members": [
+      "dust_train_00161"
+    ],
+    "canonical_high_resolution": "dust_train_00161",
+    "canonical_preserve_holdout": "dust_train_00161",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0247",
+    "members": [
+      "dust_train_00162"
+    ],
+    "canonical_high_resolution": "dust_train_00162",
+    "canonical_preserve_holdout": "dust_train_00162",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0248",
+    "members": [
+      "dust_train_00163"
+    ],
+    "canonical_high_resolution": "dust_train_00163",
+    "canonical_preserve_holdout": "dust_train_00163",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0249",
+    "members": [
+      "dust_train_00164",
+      "dust_train_00168",
+      "dust_train_00174"
+    ],
+    "canonical_high_resolution": "dust_train_00164",
+    "canonical_preserve_holdout": "dust_train_00164",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0250",
+    "members": [
+      "dust_train_00165"
+    ],
+    "canonical_high_resolution": "dust_train_00165",
+    "canonical_preserve_holdout": "dust_train_00165",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0251",
+    "members": [
+      "dust_train_00170"
+    ],
+    "canonical_high_resolution": "dust_train_00170",
+    "canonical_preserve_holdout": "dust_train_00170",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0252",
+    "members": [
+      "dust_train_00171"
+    ],
+    "canonical_high_resolution": "dust_train_00171",
+    "canonical_preserve_holdout": "dust_train_00171",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0253",
+    "members": [
+      "dust_train_00172"
+    ],
+    "canonical_high_resolution": "dust_train_00172",
+    "canonical_preserve_holdout": "dust_train_00172",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0254",
+    "members": [
+      "dust_train_00173"
+    ],
+    "canonical_high_resolution": "dust_train_00173",
+    "canonical_preserve_holdout": "dust_train_00173",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0255",
+    "members": [
+      "dust_train_00175"
+    ],
+    "canonical_high_resolution": "dust_train_00175",
+    "canonical_preserve_holdout": "dust_train_00175",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0256",
+    "members": [
+      "dust_train_00176",
+      "dust_train_00187"
+    ],
+    "canonical_high_resolution": "dust_train_00176",
+    "canonical_preserve_holdout": "dust_train_00176",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0257",
+    "members": [
+      "dust_train_00177"
+    ],
+    "canonical_high_resolution": "dust_train_00177",
+    "canonical_preserve_holdout": "dust_train_00177",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0258",
+    "members": [
+      "dust_train_00178"
+    ],
+    "canonical_high_resolution": "dust_train_00178",
+    "canonical_preserve_holdout": "dust_train_00178",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0259",
+    "members": [
+      "dust_train_00179",
+      "dust_train_00185"
+    ],
+    "canonical_high_resolution": "dust_train_00179",
+    "canonical_preserve_holdout": "dust_train_00179",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0260",
+    "members": [
+      "dust_train_00180"
+    ],
+    "canonical_high_resolution": "dust_train_00180",
+    "canonical_preserve_holdout": "dust_train_00180",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0261",
+    "members": [
+      "dust_train_00182"
+    ],
+    "canonical_high_resolution": "dust_train_00182",
+    "canonical_preserve_holdout": "dust_train_00182",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0262",
+    "members": [
+      "dust_train_00184",
+      "dust_train_00186"
+    ],
+    "canonical_high_resolution": "dust_train_00184",
+    "canonical_preserve_holdout": "dust_train_00184",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0263",
+    "members": [
+      "dust_train_00188"
+    ],
+    "canonical_high_resolution": "dust_train_00188",
+    "canonical_preserve_holdout": "dust_train_00188",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0264",
+    "members": [
+      "dust_train_00189"
+    ],
+    "canonical_high_resolution": "dust_train_00189",
+    "canonical_preserve_holdout": "dust_train_00189",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0265",
+    "members": [
+      "dust_train_00190"
+    ],
+    "canonical_high_resolution": "dust_train_00190",
+    "canonical_preserve_holdout": "dust_train_00190",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0266",
+    "members": [
+      "dust_train_00194"
+    ],
+    "canonical_high_resolution": "dust_train_00194",
+    "canonical_preserve_holdout": "dust_train_00194",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0267",
+    "members": [
+      "dust_train_00195"
+    ],
+    "canonical_high_resolution": "dust_train_00195",
+    "canonical_preserve_holdout": "dust_train_00195",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0268",
+    "members": [
+      "dust_train_00196"
+    ],
+    "canonical_high_resolution": "dust_train_00196",
+    "canonical_preserve_holdout": "dust_train_00196",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0269",
+    "members": [
+      "dust_train_00197"
+    ],
+    "canonical_high_resolution": "dust_train_00197",
+    "canonical_preserve_holdout": "dust_train_00197",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0270",
+    "members": [
+      "dust_train_00198"
+    ],
+    "canonical_high_resolution": "dust_train_00198",
+    "canonical_preserve_holdout": "dust_train_00198",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0271",
+    "members": [
+      "dust_train_00199"
+    ],
+    "canonical_high_resolution": "dust_train_00199",
+    "canonical_preserve_holdout": "dust_train_00199",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0272",
+    "members": [
+      "dust_train_00201"
+    ],
+    "canonical_high_resolution": "dust_train_00201",
+    "canonical_preserve_holdout": "dust_train_00201",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0273",
+    "members": [
+      "dust_train_00202"
+    ],
+    "canonical_high_resolution": "dust_train_00202",
+    "canonical_preserve_holdout": "dust_train_00202",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0274",
+    "members": [
+      "dust_train_00203",
+      "dust_train_00257"
+    ],
+    "canonical_high_resolution": "dust_train_00257",
+    "canonical_preserve_holdout": "dust_train_00257",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0275",
+    "members": [
+      "dust_train_00204"
+    ],
+    "canonical_high_resolution": "dust_train_00204",
+    "canonical_preserve_holdout": "dust_train_00204",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0276",
+    "members": [
+      "dust_train_00205"
+    ],
+    "canonical_high_resolution": "dust_train_00205",
+    "canonical_preserve_holdout": "dust_train_00205",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0277",
+    "members": [
+      "dust_train_00206"
+    ],
+    "canonical_high_resolution": "dust_train_00206",
+    "canonical_preserve_holdout": "dust_train_00206",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0278",
+    "members": [
+      "dust_train_00207"
+    ],
+    "canonical_high_resolution": "dust_train_00207",
+    "canonical_preserve_holdout": "dust_train_00207",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0279",
+    "members": [
+      "dust_train_00209"
+    ],
+    "canonical_high_resolution": "dust_train_00209",
+    "canonical_preserve_holdout": "dust_train_00209",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0280",
+    "members": [
+      "dust_train_00210",
+      "dust_train_00285"
+    ],
+    "canonical_high_resolution": "dust_train_00210",
+    "canonical_preserve_holdout": "dust_train_00210",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": true,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0281",
+    "members": [
+      "dust_train_00233"
+    ],
+    "canonical_high_resolution": "dust_train_00233",
+    "canonical_preserve_holdout": "dust_train_00233",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0282",
+    "members": [
+      "dust_train_00234"
+    ],
+    "canonical_high_resolution": "dust_train_00234",
+    "canonical_preserve_holdout": "dust_train_00234",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0283",
+    "members": [
+      "dust_train_00235",
+      "dust_train_00269"
+    ],
+    "canonical_high_resolution": "dust_train_00235",
+    "canonical_preserve_holdout": "dust_train_00235",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0284",
+    "members": [
+      "dust_train_00236"
+    ],
+    "canonical_high_resolution": "dust_train_00236",
+    "canonical_preserve_holdout": "dust_train_00236",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0285",
+    "members": [
+      "dust_train_00237"
+    ],
+    "canonical_high_resolution": "dust_train_00237",
+    "canonical_preserve_holdout": "dust_train_00237",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0286",
+    "members": [
+      "dust_train_00238"
+    ],
+    "canonical_high_resolution": "dust_train_00238",
+    "canonical_preserve_holdout": "dust_train_00238",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0287",
+    "members": [
+      "dust_train_00239"
+    ],
+    "canonical_high_resolution": "dust_train_00239",
+    "canonical_preserve_holdout": "dust_train_00239",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0288",
+    "members": [
+      "dust_train_00240"
+    ],
+    "canonical_high_resolution": "dust_train_00240",
+    "canonical_preserve_holdout": "dust_train_00240",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0289",
+    "members": [
+      "dust_train_00241"
+    ],
+    "canonical_high_resolution": "dust_train_00241",
+    "canonical_preserve_holdout": "dust_train_00241",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0290",
+    "members": [
+      "dust_train_00243"
+    ],
+    "canonical_high_resolution": "dust_train_00243",
+    "canonical_preserve_holdout": "dust_train_00243",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0291",
+    "members": [
+      "dust_train_00244"
+    ],
+    "canonical_high_resolution": "dust_train_00244",
+    "canonical_preserve_holdout": "dust_train_00244",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0292",
+    "members": [
+      "dust_train_00245"
+    ],
+    "canonical_high_resolution": "dust_train_00245",
+    "canonical_preserve_holdout": "dust_train_00245",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0293",
+    "members": [
+      "dust_train_00246"
+    ],
+    "canonical_high_resolution": "dust_train_00246",
+    "canonical_preserve_holdout": "dust_train_00246",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0294",
+    "members": [
+      "dust_train_00247"
+    ],
+    "canonical_high_resolution": "dust_train_00247",
+    "canonical_preserve_holdout": "dust_train_00247",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0295",
+    "members": [
+      "dust_train_00248"
+    ],
+    "canonical_high_resolution": "dust_train_00248",
+    "canonical_preserve_holdout": "dust_train_00248",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0296",
+    "members": [
+      "dust_train_00249"
+    ],
+    "canonical_high_resolution": "dust_train_00249",
+    "canonical_preserve_holdout": "dust_train_00249",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0297",
+    "members": [
+      "dust_train_00250"
+    ],
+    "canonical_high_resolution": "dust_train_00250",
+    "canonical_preserve_holdout": "dust_train_00250",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0298",
+    "members": [
+      "dust_train_00252"
+    ],
+    "canonical_high_resolution": "dust_train_00252",
+    "canonical_preserve_holdout": "dust_train_00252",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0299",
+    "members": [
+      "dust_train_00253"
+    ],
+    "canonical_high_resolution": "dust_train_00253",
+    "canonical_preserve_holdout": "dust_train_00253",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0300",
+    "members": [
+      "dust_train_00255"
+    ],
+    "canonical_high_resolution": "dust_train_00255",
+    "canonical_preserve_holdout": "dust_train_00255",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0301",
+    "members": [
+      "dust_train_00256"
+    ],
+    "canonical_high_resolution": "dust_train_00256",
+    "canonical_preserve_holdout": "dust_train_00256",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0302",
+    "members": [
+      "dust_train_00259"
+    ],
+    "canonical_high_resolution": "dust_train_00259",
+    "canonical_preserve_holdout": "dust_train_00259",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0303",
+    "members": [
+      "dust_train_00260"
+    ],
+    "canonical_high_resolution": "dust_train_00260",
+    "canonical_preserve_holdout": "dust_train_00260",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0304",
+    "members": [
+      "dust_train_00261"
+    ],
+    "canonical_high_resolution": "dust_train_00261",
+    "canonical_preserve_holdout": "dust_train_00261",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0305",
+    "members": [
+      "dust_train_00262"
+    ],
+    "canonical_high_resolution": "dust_train_00262",
+    "canonical_preserve_holdout": "dust_train_00262",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0306",
+    "members": [
+      "dust_train_00265",
+      "dust_train_00275"
+    ],
+    "canonical_high_resolution": "dust_train_00265",
+    "canonical_preserve_holdout": "dust_train_00265",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "confirmed_source_variants",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0307",
+    "members": [
+      "dust_train_00266"
+    ],
+    "canonical_high_resolution": "dust_train_00266",
+    "canonical_preserve_holdout": "dust_train_00266",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0308",
+    "members": [
+      "dust_train_00267"
+    ],
+    "canonical_high_resolution": "dust_train_00267",
+    "canonical_preserve_holdout": "dust_train_00267",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0309",
+    "members": [
+      "dust_train_00268"
+    ],
+    "canonical_high_resolution": "dust_train_00268",
+    "canonical_preserve_holdout": "dust_train_00268",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0310",
+    "members": [
+      "dust_train_00270"
+    ],
+    "canonical_high_resolution": "dust_train_00270",
+    "canonical_preserve_holdout": "dust_train_00270",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0311",
+    "members": [
+      "dust_train_00271"
+    ],
+    "canonical_high_resolution": "dust_train_00271",
+    "canonical_preserve_holdout": "dust_train_00271",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0312",
+    "members": [
+      "dust_train_00272"
+    ],
+    "canonical_high_resolution": "dust_train_00272",
+    "canonical_preserve_holdout": "dust_train_00272",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0313",
+    "members": [
+      "dust_train_00273"
+    ],
+    "canonical_high_resolution": "dust_train_00273",
+    "canonical_preserve_holdout": "dust_train_00273",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0314",
+    "members": [
+      "dust_train_00274"
+    ],
+    "canonical_high_resolution": "dust_train_00274",
+    "canonical_preserve_holdout": "dust_train_00274",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "uncertain_mixed"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0315",
+    "members": [
+      "dust_train_00276"
+    ],
+    "canonical_high_resolution": "dust_train_00276",
+    "canonical_preserve_holdout": "dust_train_00276",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0316",
+    "members": [
+      "dust_train_00277"
+    ],
+    "canonical_high_resolution": "dust_train_00277",
+    "canonical_preserve_holdout": "dust_train_00277",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0317",
+    "members": [
+      "dust_train_00278"
+    ],
+    "canonical_high_resolution": "dust_train_00278",
+    "canonical_preserve_holdout": "dust_train_00278",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0318",
+    "members": [
+      "dust_train_00279"
+    ],
+    "canonical_high_resolution": "dust_train_00279",
+    "canonical_preserve_holdout": "dust_train_00279",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0319",
+    "members": [
+      "dust_train_00280"
+    ],
+    "canonical_high_resolution": "dust_train_00280",
+    "canonical_preserve_holdout": "dust_train_00280",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0320",
+    "members": [
+      "dust_train_00281"
+    ],
+    "canonical_high_resolution": "dust_train_00281",
+    "canonical_preserve_holdout": "dust_train_00281",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0321",
+    "members": [
+      "dust_train_00282"
+    ],
+    "canonical_high_resolution": "dust_train_00282",
+    "canonical_preserve_holdout": "dust_train_00282",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0322",
+    "members": [
+      "dust_train_00283"
+    ],
+    "canonical_high_resolution": "dust_train_00283",
+    "canonical_preserve_holdout": "dust_train_00283",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0323",
+    "members": [
+      "dust_train_00284"
+    ],
+    "canonical_high_resolution": "dust_train_00284",
+    "canonical_preserve_holdout": "dust_train_00284",
+    "original_splits": [
+      "train"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0324",
+    "members": [
+      "dust_valid_00001"
+    ],
+    "canonical_high_resolution": "dust_valid_00001",
+    "canonical_preserve_holdout": "dust_valid_00001",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0325",
+    "members": [
+      "dust_valid_00002"
+    ],
+    "canonical_high_resolution": "dust_valid_00002",
+    "canonical_preserve_holdout": "dust_valid_00002",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0326",
+    "members": [
+      "dust_valid_00003"
+    ],
+    "canonical_high_resolution": "dust_valid_00003",
+    "canonical_preserve_holdout": "dust_valid_00003",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0327",
+    "members": [
+      "dust_valid_00004"
+    ],
+    "canonical_high_resolution": "dust_valid_00004",
+    "canonical_preserve_holdout": "dust_valid_00004",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0328",
+    "members": [
+      "dust_valid_00005"
+    ],
+    "canonical_high_resolution": "dust_valid_00005",
+    "canonical_preserve_holdout": "dust_valid_00005",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0329",
+    "members": [
+      "dust_valid_00006"
+    ],
+    "canonical_high_resolution": "dust_valid_00006",
+    "canonical_preserve_holdout": "dust_valid_00006",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0330",
+    "members": [
+      "dust_valid_00007"
+    ],
+    "canonical_high_resolution": "dust_valid_00007",
+    "canonical_preserve_holdout": "dust_valid_00007",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0331",
+    "members": [
+      "dust_valid_00008"
+    ],
+    "canonical_high_resolution": "dust_valid_00008",
+    "canonical_preserve_holdout": "dust_valid_00008",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0332",
+    "members": [
+      "dust_valid_00009"
+    ],
+    "canonical_high_resolution": "dust_valid_00009",
+    "canonical_preserve_holdout": "dust_valid_00009",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0333",
+    "members": [
+      "dust_valid_00010"
+    ],
+    "canonical_high_resolution": "dust_valid_00010",
+    "canonical_preserve_holdout": "dust_valid_00010",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0334",
+    "members": [
+      "dust_valid_00011"
+    ],
+    "canonical_high_resolution": "dust_valid_00011",
+    "canonical_preserve_holdout": "dust_valid_00011",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0335",
+    "members": [
+      "dust_valid_00012"
+    ],
+    "canonical_high_resolution": "dust_valid_00012",
+    "canonical_preserve_holdout": "dust_valid_00012",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0336",
+    "members": [
+      "dust_valid_00013"
+    ],
+    "canonical_high_resolution": "dust_valid_00013",
+    "canonical_preserve_holdout": "dust_valid_00013",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0337",
+    "members": [
+      "dust_valid_00014"
+    ],
+    "canonical_high_resolution": "dust_valid_00014",
+    "canonical_preserve_holdout": "dust_valid_00014",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0338",
+    "members": [
+      "dust_valid_00015"
+    ],
+    "canonical_high_resolution": "dust_valid_00015",
+    "canonical_preserve_holdout": "dust_valid_00015",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0339",
+    "members": [
+      "dust_valid_00016"
+    ],
+    "canonical_high_resolution": "dust_valid_00016",
+    "canonical_preserve_holdout": "dust_valid_00016",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0340",
+    "members": [
+      "dust_valid_00017"
+    ],
+    "canonical_high_resolution": "dust_valid_00017",
+    "canonical_preserve_holdout": "dust_valid_00017",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0341",
+    "members": [
+      "dust_valid_00018"
+    ],
+    "canonical_high_resolution": "dust_valid_00018",
+    "canonical_preserve_holdout": "dust_valid_00018",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0342",
+    "members": [
+      "dust_valid_00019"
+    ],
+    "canonical_high_resolution": "dust_valid_00019",
+    "canonical_preserve_holdout": "dust_valid_00019",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0343",
+    "members": [
+      "dust_valid_00020"
+    ],
+    "canonical_high_resolution": "dust_valid_00020",
+    "canonical_preserve_holdout": "dust_valid_00020",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0344",
+    "members": [
+      "dust_valid_00021"
+    ],
+    "canonical_high_resolution": "dust_valid_00021",
+    "canonical_preserve_holdout": "dust_valid_00021",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0345",
+    "members": [
+      "dust_valid_00022"
+    ],
+    "canonical_high_resolution": "dust_valid_00022",
+    "canonical_preserve_holdout": "dust_valid_00022",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0346",
+    "members": [
+      "dust_valid_00023"
+    ],
+    "canonical_high_resolution": "dust_valid_00023",
+    "canonical_preserve_holdout": "dust_valid_00023",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0347",
+    "members": [
+      "dust_valid_00024"
+    ],
+    "canonical_high_resolution": "dust_valid_00024",
+    "canonical_preserve_holdout": "dust_valid_00024",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0348",
+    "members": [
+      "dust_valid_00025"
+    ],
+    "canonical_high_resolution": "dust_valid_00025",
+    "canonical_preserve_holdout": "dust_valid_00025",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0349",
+    "members": [
+      "dust_valid_00026"
+    ],
+    "canonical_high_resolution": "dust_valid_00026",
+    "canonical_preserve_holdout": "dust_valid_00026",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0350",
+    "members": [
+      "dust_valid_00027"
+    ],
+    "canonical_high_resolution": "dust_valid_00027",
+    "canonical_preserve_holdout": "dust_valid_00027",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0351",
+    "members": [
+      "dust_valid_00028"
+    ],
+    "canonical_high_resolution": "dust_valid_00028",
+    "canonical_preserve_holdout": "dust_valid_00028",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0352",
+    "members": [
+      "dust_valid_00029"
+    ],
+    "canonical_high_resolution": "dust_valid_00029",
+    "canonical_preserve_holdout": "dust_valid_00029",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0353",
+    "members": [
+      "dust_valid_00030"
+    ],
+    "canonical_high_resolution": "dust_valid_00030",
+    "canonical_preserve_holdout": "dust_valid_00030",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0354",
+    "members": [
+      "dust_valid_00031"
+    ],
+    "canonical_high_resolution": "dust_valid_00031",
+    "canonical_preserve_holdout": "dust_valid_00031",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0355",
+    "members": [
+      "dust_valid_00032"
+    ],
+    "canonical_high_resolution": "dust_valid_00032",
+    "canonical_preserve_holdout": "dust_valid_00032",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0356",
+    "members": [
+      "dust_valid_00033"
+    ],
+    "canonical_high_resolution": "dust_valid_00033",
+    "canonical_preserve_holdout": "dust_valid_00033",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0357",
+    "members": [
+      "dust_valid_00034"
+    ],
+    "canonical_high_resolution": "dust_valid_00034",
+    "canonical_preserve_holdout": "dust_valid_00034",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0358",
+    "members": [
+      "dust_valid_00035"
+    ],
+    "canonical_high_resolution": "dust_valid_00035",
+    "canonical_preserve_holdout": "dust_valid_00035",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0359",
+    "members": [
+      "dust_valid_00036"
+    ],
+    "canonical_high_resolution": "dust_valid_00036",
+    "canonical_preserve_holdout": "dust_valid_00036",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0360",
+    "members": [
+      "dust_valid_00037"
+    ],
+    "canonical_high_resolution": "dust_valid_00037",
+    "canonical_preserve_holdout": "dust_valid_00037",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0361",
+    "members": [
+      "dust_valid_00038"
+    ],
+    "canonical_high_resolution": "dust_valid_00038",
+    "canonical_preserve_holdout": "dust_valid_00038",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0362",
+    "members": [
+      "dust_valid_00039"
+    ],
+    "canonical_high_resolution": "dust_valid_00039",
+    "canonical_preserve_holdout": "dust_valid_00039",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0363",
+    "members": [
+      "dust_valid_00040"
+    ],
+    "canonical_high_resolution": "dust_valid_00040",
+    "canonical_preserve_holdout": "dust_valid_00040",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0364",
+    "members": [
+      "dust_valid_00041"
+    ],
+    "canonical_high_resolution": "dust_valid_00041",
+    "canonical_preserve_holdout": "dust_valid_00041",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0365",
+    "members": [
+      "dust_valid_00042"
+    ],
+    "canonical_high_resolution": "dust_valid_00042",
+    "canonical_preserve_holdout": "dust_valid_00042",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0366",
+    "members": [
+      "dust_valid_00043"
+    ],
+    "canonical_high_resolution": "dust_valid_00043",
+    "canonical_preserve_holdout": "dust_valid_00043",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0367",
+    "members": [
+      "dust_valid_00044"
+    ],
+    "canonical_high_resolution": "dust_valid_00044",
+    "canonical_preserve_holdout": "dust_valid_00044",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0368",
+    "members": [
+      "dust_valid_00045"
+    ],
+    "canonical_high_resolution": "dust_valid_00045",
+    "canonical_preserve_holdout": "dust_valid_00045",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0369",
+    "members": [
+      "dust_valid_00046"
+    ],
+    "canonical_high_resolution": "dust_valid_00046",
+    "canonical_preserve_holdout": "dust_valid_00046",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0370",
+    "members": [
+      "dust_valid_00047"
+    ],
+    "canonical_high_resolution": "dust_valid_00047",
+    "canonical_preserve_holdout": "dust_valid_00047",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0371",
+    "members": [
+      "dust_valid_00048"
+    ],
+    "canonical_high_resolution": "dust_valid_00048",
+    "canonical_preserve_holdout": "dust_valid_00048",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "uncertain_mixed"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0372",
+    "members": [
+      "dust_valid_00049"
+    ],
+    "canonical_high_resolution": "dust_valid_00049",
+    "canonical_preserve_holdout": "dust_valid_00049",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0373",
+    "members": [
+      "dust_valid_00050"
+    ],
+    "canonical_high_resolution": "dust_valid_00050",
+    "canonical_preserve_holdout": "dust_valid_00050",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0374",
+    "members": [
+      "dust_valid_00051"
+    ],
+    "canonical_high_resolution": "dust_valid_00051",
+    "canonical_preserve_holdout": "dust_valid_00051",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0375",
+    "members": [
+      "dust_valid_00052"
+    ],
+    "canonical_high_resolution": "dust_valid_00052",
+    "canonical_preserve_holdout": "dust_valid_00052",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0376",
+    "members": [
+      "dust_valid_00053"
+    ],
+    "canonical_high_resolution": "dust_valid_00053",
+    "canonical_preserve_holdout": "dust_valid_00053",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0377",
+    "members": [
+      "dust_valid_00054"
+    ],
+    "canonical_high_resolution": "dust_valid_00054",
+    "canonical_preserve_holdout": "dust_valid_00054",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0378",
+    "members": [
+      "dust_valid_00055"
+    ],
+    "canonical_high_resolution": "dust_valid_00055",
+    "canonical_preserve_holdout": "dust_valid_00055",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0379",
+    "members": [
+      "dust_valid_00056"
+    ],
+    "canonical_high_resolution": "dust_valid_00056",
+    "canonical_preserve_holdout": "dust_valid_00056",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0380",
+    "members": [
+      "dust_valid_00057"
+    ],
+    "canonical_high_resolution": "dust_valid_00057",
+    "canonical_preserve_holdout": "dust_valid_00057",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0381",
+    "members": [
+      "dust_valid_00058"
+    ],
+    "canonical_high_resolution": "dust_valid_00058",
+    "canonical_preserve_holdout": "dust_valid_00058",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0382",
+    "members": [
+      "dust_valid_00059"
+    ],
+    "canonical_high_resolution": "dust_valid_00059",
+    "canonical_preserve_holdout": "dust_valid_00059",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0383",
+    "members": [
+      "dust_valid_00060"
+    ],
+    "canonical_high_resolution": "dust_valid_00060",
+    "canonical_preserve_holdout": "dust_valid_00060",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0384",
+    "members": [
+      "dust_valid_00061"
+    ],
+    "canonical_high_resolution": "dust_valid_00061",
+    "canonical_preserve_holdout": "dust_valid_00061",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0385",
+    "members": [
+      "dust_valid_00062"
+    ],
+    "canonical_high_resolution": "dust_valid_00062",
+    "canonical_preserve_holdout": "dust_valid_00062",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0386",
+    "members": [
+      "dust_valid_00063"
+    ],
+    "canonical_high_resolution": "dust_valid_00063",
+    "canonical_preserve_holdout": "dust_valid_00063",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0387",
+    "members": [
+      "dust_valid_00064"
+    ],
+    "canonical_high_resolution": "dust_valid_00064",
+    "canonical_preserve_holdout": "dust_valid_00064",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0388",
+    "members": [
+      "dust_valid_00065"
+    ],
+    "canonical_high_resolution": "dust_valid_00065",
+    "canonical_preserve_holdout": "dust_valid_00065",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0389",
+    "members": [
+      "dust_valid_00066"
+    ],
+    "canonical_high_resolution": "dust_valid_00066",
+    "canonical_preserve_holdout": "dust_valid_00066",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0390",
+    "members": [
+      "dust_valid_00067"
+    ],
+    "canonical_high_resolution": "dust_valid_00067",
+    "canonical_preserve_holdout": "dust_valid_00067",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0391",
+    "members": [
+      "dust_valid_00068"
+    ],
+    "canonical_high_resolution": "dust_valid_00068",
+    "canonical_preserve_holdout": "dust_valid_00068",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "haze_fog"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0392",
+    "members": [
+      "dust_valid_00069"
+    ],
+    "canonical_high_resolution": "dust_valid_00069",
+    "canonical_preserve_holdout": "dust_valid_00069",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0393",
+    "members": [
+      "dust_valid_00070"
+    ],
+    "canonical_high_resolution": "dust_valid_00070",
+    "canonical_preserve_holdout": "dust_valid_00070",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0394",
+    "members": [
+      "dust_valid_00071"
+    ],
+    "canonical_high_resolution": "dust_valid_00071",
+    "canonical_preserve_holdout": "dust_valid_00071",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0395",
+    "members": [
+      "dust_valid_00072"
+    ],
+    "canonical_high_resolution": "dust_valid_00072",
+    "canonical_preserve_holdout": "dust_valid_00072",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0396",
+    "members": [
+      "dust_valid_00073"
+    ],
+    "canonical_high_resolution": "dust_valid_00073",
+    "canonical_preserve_holdout": "dust_valid_00073",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0397",
+    "members": [
+      "dust_valid_00074"
+    ],
+    "canonical_high_resolution": "dust_valid_00074",
+    "canonical_preserve_holdout": "dust_valid_00074",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0398",
+    "members": [
+      "dust_valid_00075"
+    ],
+    "canonical_high_resolution": "dust_valid_00075",
+    "canonical_preserve_holdout": "dust_valid_00075",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0399",
+    "members": [
+      "dust_valid_00076"
+    ],
+    "canonical_high_resolution": "dust_valid_00076",
+    "canonical_preserve_holdout": "dust_valid_00076",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0400",
+    "members": [
+      "dust_valid_00077"
+    ],
+    "canonical_high_resolution": "dust_valid_00077",
+    "canonical_preserve_holdout": "dust_valid_00077",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0401",
+    "members": [
+      "dust_valid_00078"
+    ],
+    "canonical_high_resolution": "dust_valid_00078",
+    "canonical_preserve_holdout": "dust_valid_00078",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0402",
+    "members": [
+      "dust_valid_00079"
+    ],
+    "canonical_high_resolution": "dust_valid_00079",
+    "canonical_preserve_holdout": "dust_valid_00079",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0403",
+    "members": [
+      "dust_valid_00080"
+    ],
+    "canonical_high_resolution": "dust_valid_00080",
+    "canonical_preserve_holdout": "dust_valid_00080",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0404",
+    "members": [
+      "dust_valid_00081"
+    ],
+    "canonical_high_resolution": "dust_valid_00081",
+    "canonical_preserve_holdout": "dust_valid_00081",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0405",
+    "members": [
+      "dust_valid_00082"
+    ],
+    "canonical_high_resolution": "dust_valid_00082",
+    "canonical_preserve_holdout": "dust_valid_00082",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0406",
+    "members": [
+      "dust_valid_00083"
+    ],
+    "canonical_high_resolution": "dust_valid_00083",
+    "canonical_preserve_holdout": "dust_valid_00083",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0407",
+    "members": [
+      "dust_valid_00084"
+    ],
+    "canonical_high_resolution": "dust_valid_00084",
+    "canonical_preserve_holdout": "dust_valid_00084",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0408",
+    "members": [
+      "dust_valid_00085"
+    ],
+    "canonical_high_resolution": "dust_valid_00085",
+    "canonical_preserve_holdout": "dust_valid_00085",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0409",
+    "members": [
+      "dust_valid_00086"
+    ],
+    "canonical_high_resolution": "dust_valid_00086",
+    "canonical_preserve_holdout": "dust_valid_00086",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0410",
+    "members": [
+      "dust_valid_00087"
+    ],
+    "canonical_high_resolution": "dust_valid_00087",
+    "canonical_preserve_holdout": "dust_valid_00087",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0411",
+    "members": [
+      "dust_valid_00088"
+    ],
+    "canonical_high_resolution": "dust_valid_00088",
+    "canonical_preserve_holdout": "dust_valid_00088",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0412",
+    "members": [
+      "dust_valid_00089"
+    ],
+    "canonical_high_resolution": "dust_valid_00089",
+    "canonical_preserve_holdout": "dust_valid_00089",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0413",
+    "members": [
+      "dust_valid_00090"
+    ],
+    "canonical_high_resolution": "dust_valid_00090",
+    "canonical_preserve_holdout": "dust_valid_00090",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0414",
+    "members": [
+      "dust_valid_00091"
+    ],
+    "canonical_high_resolution": "dust_valid_00091",
+    "canonical_preserve_holdout": "dust_valid_00091",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0415",
+    "members": [
+      "dust_valid_00092"
+    ],
+    "canonical_high_resolution": "dust_valid_00092",
+    "canonical_preserve_holdout": "dust_valid_00092",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0416",
+    "members": [
+      "dust_valid_00093"
+    ],
+    "canonical_high_resolution": "dust_valid_00093",
+    "canonical_preserve_holdout": "dust_valid_00093",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0417",
+    "members": [
+      "dust_valid_00094"
+    ],
+    "canonical_high_resolution": "dust_valid_00094",
+    "canonical_preserve_holdout": "dust_valid_00094",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0418",
+    "members": [
+      "dust_valid_00095"
+    ],
+    "canonical_high_resolution": "dust_valid_00095",
+    "canonical_preserve_holdout": "dust_valid_00095",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0419",
+    "members": [
+      "dust_valid_00096"
+    ],
+    "canonical_high_resolution": "dust_valid_00096",
+    "canonical_preserve_holdout": "dust_valid_00096",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0420",
+    "members": [
+      "dust_valid_00097"
+    ],
+    "canonical_high_resolution": "dust_valid_00097",
+    "canonical_preserve_holdout": "dust_valid_00097",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0421",
+    "members": [
+      "dust_valid_00098"
+    ],
+    "canonical_high_resolution": "dust_valid_00098",
+    "canonical_preserve_holdout": "dust_valid_00098",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0422",
+    "members": [
+      "dust_valid_00099"
+    ],
+    "canonical_high_resolution": "dust_valid_00099",
+    "canonical_preserve_holdout": "dust_valid_00099",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0423",
+    "members": [
+      "dust_valid_00100"
+    ],
+    "canonical_high_resolution": "dust_valid_00100",
+    "canonical_preserve_holdout": "dust_valid_00100",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0424",
+    "members": [
+      "dust_valid_00101"
+    ],
+    "canonical_high_resolution": "dust_valid_00101",
+    "canonical_preserve_holdout": "dust_valid_00101",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0425",
+    "members": [
+      "dust_valid_00102"
+    ],
+    "canonical_high_resolution": "dust_valid_00102",
+    "canonical_preserve_holdout": "dust_valid_00102",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0426",
+    "members": [
+      "dust_valid_00103"
+    ],
+    "canonical_high_resolution": "dust_valid_00103",
+    "canonical_preserve_holdout": "dust_valid_00103",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0427",
+    "members": [
+      "dust_valid_00104"
+    ],
+    "canonical_high_resolution": "dust_valid_00104",
+    "canonical_preserve_holdout": "dust_valid_00104",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0428",
+    "members": [
+      "dust_valid_00105"
+    ],
+    "canonical_high_resolution": "dust_valid_00105",
+    "canonical_preserve_holdout": "dust_valid_00105",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0429",
+    "members": [
+      "dust_valid_00106"
+    ],
+    "canonical_high_resolution": "dust_valid_00106",
+    "canonical_preserve_holdout": "dust_valid_00106",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0430",
+    "members": [
+      "dust_valid_00107"
+    ],
+    "canonical_high_resolution": "dust_valid_00107",
+    "canonical_preserve_holdout": "dust_valid_00107",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0431",
+    "members": [
+      "dust_valid_00108"
+    ],
+    "canonical_high_resolution": "dust_valid_00108",
+    "canonical_preserve_holdout": "dust_valid_00108",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0432",
+    "members": [
+      "dust_valid_00109"
+    ],
+    "canonical_high_resolution": "dust_valid_00109",
+    "canonical_preserve_holdout": "dust_valid_00109",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0433",
+    "members": [
+      "dust_valid_00110"
+    ],
+    "canonical_high_resolution": "dust_valid_00110",
+    "canonical_preserve_holdout": "dust_valid_00110",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0434",
+    "members": [
+      "dust_valid_00111"
+    ],
+    "canonical_high_resolution": "dust_valid_00111",
+    "canonical_preserve_holdout": "dust_valid_00111",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0435",
+    "members": [
+      "dust_valid_00112"
+    ],
+    "canonical_high_resolution": "dust_valid_00112",
+    "canonical_preserve_holdout": "dust_valid_00112",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0436",
+    "members": [
+      "dust_valid_00113"
+    ],
+    "canonical_high_resolution": "dust_valid_00113",
+    "canonical_preserve_holdout": "dust_valid_00113",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0437",
+    "members": [
+      "dust_valid_00114"
+    ],
+    "canonical_high_resolution": "dust_valid_00114",
+    "canonical_preserve_holdout": "dust_valid_00114",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0438",
+    "members": [
+      "dust_valid_00115"
+    ],
+    "canonical_high_resolution": "dust_valid_00115",
+    "canonical_preserve_holdout": "dust_valid_00115",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0439",
+    "members": [
+      "dust_valid_00116"
+    ],
+    "canonical_high_resolution": "dust_valid_00116",
+    "canonical_preserve_holdout": "dust_valid_00116",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0440",
+    "members": [
+      "dust_valid_00117"
+    ],
+    "canonical_high_resolution": "dust_valid_00117",
+    "canonical_preserve_holdout": "dust_valid_00117",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0441",
+    "members": [
+      "dust_valid_00118"
+    ],
+    "canonical_high_resolution": "dust_valid_00118",
+    "canonical_preserve_holdout": "dust_valid_00118",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0442",
+    "members": [
+      "dust_valid_00119"
+    ],
+    "canonical_high_resolution": "dust_valid_00119",
+    "canonical_preserve_holdout": "dust_valid_00119",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0443",
+    "members": [
+      "dust_valid_00120"
+    ],
+    "canonical_high_resolution": "dust_valid_00120",
+    "canonical_preserve_holdout": "dust_valid_00120",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0444",
+    "members": [
+      "dust_valid_00121"
+    ],
+    "canonical_high_resolution": "dust_valid_00121",
+    "canonical_preserve_holdout": "dust_valid_00121",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0445",
+    "members": [
+      "dust_valid_00122"
+    ],
+    "canonical_high_resolution": "dust_valid_00122",
+    "canonical_preserve_holdout": "dust_valid_00122",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0446",
+    "members": [
+      "dust_valid_00123"
+    ],
+    "canonical_high_resolution": "dust_valid_00123",
+    "canonical_preserve_holdout": "dust_valid_00123",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0447",
+    "members": [
+      "dust_valid_00124"
+    ],
+    "canonical_high_resolution": "dust_valid_00124",
+    "canonical_preserve_holdout": "dust_valid_00124",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0448",
+    "members": [
+      "dust_valid_00125"
+    ],
+    "canonical_high_resolution": "dust_valid_00125",
+    "canonical_preserve_holdout": "dust_valid_00125",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0449",
+    "members": [
+      "dust_valid_00126"
+    ],
+    "canonical_high_resolution": "dust_valid_00126",
+    "canonical_preserve_holdout": "dust_valid_00126",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0450",
+    "members": [
+      "dust_valid_00127"
+    ],
+    "canonical_high_resolution": "dust_valid_00127",
+    "canonical_preserve_holdout": "dust_valid_00127",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0451",
+    "members": [
+      "dust_valid_00128"
+    ],
+    "canonical_high_resolution": "dust_valid_00128",
+    "canonical_preserve_holdout": "dust_valid_00128",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0452",
+    "members": [
+      "dust_valid_00129"
+    ],
+    "canonical_high_resolution": "dust_valid_00129",
+    "canonical_preserve_holdout": "dust_valid_00129",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  },
+  {
+    "source_group": "S0453",
+    "members": [
+      "dust_valid_00130"
+    ],
+    "canonical_high_resolution": "dust_valid_00130",
+    "canonical_preserve_holdout": "dust_valid_00130",
+    "original_splits": [
+      "valid"
+    ],
+    "weather_labels": [
+      "sand_dust"
+    ],
+    "class_count_conflict": false,
+    "review_status": "no_confirmed_match",
+    "scene_grouping_complete": false
+  }
+]

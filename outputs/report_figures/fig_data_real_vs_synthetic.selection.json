@@ -1,0 +1,47 @@
+{
+  "rule": "* COCO scene: among eval scenes with >= 3 boxes and a 4:3 landscape frame, the one whose mean estimated t\n    at each level is closest (summed absolute deviation) to that level's mean.\n  * XWOD images: the image whose mean estimated t is nearest each percentile.",
+  "coco_eval_image_id": 76416,
+  "coco_mean_t": {
+    "clean": 0.7759825587272644,
+    "mild": 0.4869235157966614,
+    "moderate": 0.3766801059246063,
+    "severe": 0.29746559262275696
+  },
+  "synthetic_level_mean_t": {
+    "clean": 0.763019553669121,
+    "mild": 0.5074065010184827,
+    "moderate": 0.38065840627836145,
+    "severe": 0.2872959156723126
+  },
+  "xwod": [
+    {
+      "percentile": 90,
+      "image_id": 169,
+      "mean_t": 0.7147213220596313,
+      "path": "C:\\Users\\ASUS\\Desktop\\Masters\\Fall 2026\\Adv CV\\Project\\Dataset\\XWOD\\xwod_curated_v1\\train\\images\\dust_valid_00028.jpg"
+    },
+    {
+      "percentile": 60,
+      "image_id": 128,
+      "mean_t": 0.47272980213165283,
+      "path": "C:\\Users\\ASUS\\Desktop\\Masters\\Fall 2026\\Adv CV\\Project\\Dataset\\XWOD\\xwod_curated_v1\\train\\images\\dust_train_00247.jpg"
+    },
+    {
+      "percentile": 30,
+      "image_id": 146,
+      "mean_t": 0.3810870051383972,
+      "path": "C:\\Users\\ASUS\\Desktop\\Masters\\Fall 2026\\Adv CV\\Project\\Dataset\\XWOD\\xwod_curated_v1\\train\\images\\dust_valid_00004.jpg"
+    },
+    {
+      "percentile": 10,
+      "image_id": 153,
+      "mean_t": 0.2860633134841919,
+      "path": "C:\\Users\\ASUS\\Desktop\\Masters\\Fall 2026\\Adv CV\\Project\\Dataset\\XWOD\\xwod_curated_v1\\train\\images\\dust_valid_00011.jpg"
+    }
+  ],
+  "xwod_mean_t": {
+    "mean": 0.4808936258531966,
+    "median": 0.4443463385105133,
+    "gated_fraction": 0.47924528301886793
+  }
+}

@@ -1,0 +1,503 @@
+{
+  "generated_utc": "2026-11-26T11:36:34.000364+00:00",
+  "source": "C:\\Users\\ASUS\\Desktop\\Masters\\Fall 2026\\Adv CV\\Project\\Dataset\\xwod_dataset\\xwod_dataset\\xwod-dust",
+  "images": 560,
+  "annotation_boxes": 3321,
+  "weather": {
+    "haze_fog": 167,
+    "sand_dust": 385,
+    "uncertain_mixed": 8
+  },
+  "splits": {
+    "test": 145,
+    "train": 285,
+    "valid": 130
+  },
+  "split_weather": {
+    "train": {
+      "haze_fog": 53,
+      "sand_dust": 228,
+      "uncertain_mixed": 4
+    },
+    "valid": {
+      "sand_dust": 127,
+      "uncertain_mixed": 1,
+      "haze_fog": 2
+    },
+    "test": {
+      "haze_fog": 112,
+      "sand_dust": 30,
+      "uncertain_mixed": 3
+    }
+  },
+  "class_map": {
+    "0": "person",
+    "1": "car",
+    "2": "truck",
+    "3": "motorcycle",
+    "4": "bus",
+    "5": "bicycle"
+  },
+  "class_map_basis": "https://github.com/kuanting/xwod (class order; visually cross-checked). Original data.yaml absent in supplied subset.",
+  "class_boxes": {
+    "car": 2343,
+    "bus": 114,
+    "person": 463,
+    "truck": 302,
+    "motorcycle": 81,
+    "bicycle": 18
+  },
+  "weather_class_boxes": {
+    "haze_fog": {
+      "car": 747,
+      "bus": 42,
+      "person": 87,
+      "truck": 70,
+      "motorcycle": 14,
+      "bicycle": 9
+    },
+    "sand_dust": {
+      "car": 1573,
+      "truck": 230,
+      "bus": 72,
+      "person": 370,
+      "motorcycle": 65,
+      "bicycle": 9
+    },
+    "uncertain_mixed": {
+      "car": 23,
+      "person": 6,
+      "truck": 2,
+      "motorcycle": 2
+    }
+  },
+  "split_class_boxes": {
+    "train": {
+      "car": 1462,
+      "person": 154,
+      "motorcycle": 51,
+      "truck": 170,
+      "bus": 43,
+      "bicycle": 9
+    },
+    "valid": {
+      "bus": 34,
+      "truck": 76,
+      "car": 137,
+      "motorcycle": 14,
+      "person": 208
+    },
+    "test": {
+      "car": 744,
+      "bus": 37,
+      "person": 101,
+      "truck": 56,
+      "motorcycle": 16,
+      "bicycle": 9
+    }
+  },
+  "dimensions": {
+    "900x562": 1,
+    "460x346": 1,
+    "800x443": 1,
+    "741x536": 1,
+    "940x627": 1,
+    "592x366": 1,
+    "1024x571": 1,
+    "1600x800": 1,
+    "620x350": 2,
+    "800x448": 1,
+    "540x301": 1,
+    "607x341": 1,
+    "780x438": 3,
+    "780x439": 4,
+    "620x400": 1,
+    "650x294": 1,
+    "600x300": 3,
+    "1280x720": 44,
+    "990x1485": 2,
+    "960x380": 1,
+    "448x252": 1,
+    "800x500": 2,
+    "862x646": 1,
+    "1136x721": 1,
+    "602x337": 2,
+    "1200x676": 1,
+    "1200x675": 1,
+    "600x324": 1,
+    "1060x340": 2,
+    "992x558": 1,
+    "540x405": 1,
+    "465x340": 1,
+    "1280x721": 14,
+    "1280x755": 2,
+    "1280x793": 1,
+    "1280x788": 3,
+    "1280x960": 17,
+    "1280x857": 3,
+    "1280x768": 6,
+    "1280x781": 3,
+    "1280x808": 2,
+    "1280x780": 2,
+    "1280x851": 5,
+    "1280x647": 1,
+    "1280x669": 2,
+    "1280x921": 3,
+    "1280x719": 10,
+    "1280x833": 3,
+    "1280x911": 1,
+    "1280x665": 2,
+    "1280x891": 2,
+    "1280x852": 10,
+    "1280x853": 16,
+    "1024x682": 1,
+    "1280x796": 1,
+    "1280x854": 11,
+    "1280x805": 2,
+    "1280x789": 2,
+    "1280x826": 5,
+    "1280x775": 1,
+    "1280x1164": 1,
+    "1280x832": 2,
+    "1280x957": 1,
+    "1024x686": 1,
+    "1280x800": 7,
+    "1280x783": 4,
+    "1269x854": 1,
+    "1280x769": 2,
+    "1280x723": 3,
+    "1280x822": 1,
+    "1279x853": 1,
+    "1279x1862": 1,
+    "1280x850": 2,
+    "1280x840": 1,
+    "1280x836": 1,
+    "1280x908": 1,
+    "1280x736": 1,
+    "1280x963": 1,
+    "1280x843": 5,
+    "1280x856": 1,
+    "1280x835": 1,
+    "1280x799": 1,
+    "1280x838": 1,
+    "1280x706": 1,
+    "1280x1003": 3,
+    "1280x713": 1,
+    "1280x659": 1,
+    "960x527": 1,
+    "1280x858": 1,
+    "1280x864": 1,
+    "1280x914": 3,
+    "1280x798": 4,
+    "1200x674": 1,
+    "1280x759": 1,
+    "1280x621": 1,
+    "1280x727": 1,
+    "1280x829": 1,
+    "1280x842": 2,
+    "1280x715": 1,
+    "1280x1046": 1,
+    "1600x900": 1,
+    "1280x661": 1,
+    "695x450": 1,
+    "1280x1122": 1,
+    "1280x1707": 4,
+    "1278x1177": 1,
+    "1280x724": 1,
+    "1280x507": 1,
+    "1280x725": 1,
+    "1280x678": 2,
+    "1280x653": 1,
+    "1600x844": 1,
+    "1280x703": 1,
+    "1280x834": 1,
+    "1280x595": 1,
+    "1280x841": 2,
+    "1280x568": 1,
+    "1280x607": 1,
+    "1280x717": 4,
+    "1280x695": 2,
+    "1280x879": 2,
+    "780x585": 1,
+    "1500x1000": 1,
+    "1200x719": 1,
+    "1280x791": 1,
+    "1280x824": 2,
+    "1280x1280": 3,
+    "1280x751": 2,
+    "1024x659": 1,
+    "1280x959": 2,
+    "1280x718": 3,
+    "1280x640": 3,
+    "1024x576": 1,
+    "1280x812": 1,
+    "1280x675": 1,
+    "380x285": 1,
+    "928x772": 1,
+    "1280x868": 1,
+    "1280x672": 1,
+    "1280x767": 1,
+    "1280x677": 1,
+    "1280x608": 1,
+    "825x510": 1,
+    "800x480": 1,
+    "1280x691": 1,
+    "1280x918": 1,
+    "1280x830": 1,
+    "1280x737": 1,
+    "800x550": 1,
+    "798x296": 2,
+    "700x479": 2,
+    "2272x1511": 1,
+    "1024x768": 1,
+    "645x319": 1,
+    "500x333": 1,
+    "800x533": 1,
+    "640x480": 1,
+    "620x347": 1,
+    "1280x763": 1,
+    "1000x428": 1,
+    "1024x688": 1,
+    "570x316": 1,
+    "960x540": 1,
+    "640x447": 1,
+    "640x420": 1,
+    "1280x770": 1,
+    "1280x664": 1,
+    "1280x495": 1,
+    "1280x831": 2,
+    "1280x731": 1,
+    "1280x556": 2,
+    "800x423": 1,
+    "1280x685": 1,
+    "620x348": 1,
+    "1280x644": 1,
+    "660x352": 1,
+    "920x517": 1,
+    "800x450": 1,
+    "1280x811": 1,
+    "1280x804": 1,
+    "1280x686": 1,
+    "1280x823": 1,
+    "1280x961": 3,
+    "1280x844": 2,
+    "1280x956": 1,
+    "1280x849": 1,
+    "1300x731": 1,
+    "1280x779": 1,
+    "405x543": 1,
+    "1024x610": 1,
+    "793x587": 1,
+    "1280x860": 1,
+    "859x860": 1,
+    "1280x915": 1,
+    "1280x785": 1,
+    "1280x905": 1,
+    "1280x815": 1,
+    "1278x1408": 1,
+    "1280x610": 1,
+    "1280x762": 1,
+    "1278x1277": 1,
+    "1280x684": 1,
+    "1280x722": 1,
+    "1280x894": 1,
+    "1280x651": 1,
+    "540x506": 1,
+    "1280x477": 1,
+    "1280x754": 2,
+    "411x268": 1,
+    "1280x837": 1,
+    "1280x733": 2,
+    "1280x683": 1,
+    "1280x765": 1,
+    "1007x278": 1,
+    "1280x407": 1,
+    "897x599": 2,
+    "1009x600": 1,
+    "640x640": 130
+  },
+  "issues": {
+    "exif_orientation": 31,
+    "invalid_box": 77
+  },
+  "exact_byte_groups": [
+    [
+      "dust_test_00037",
+      "dust_test_00139"
+    ],
+    [
+      "dust_test_00053",
+      "dust_test_00064"
+    ],
+    [
+      "dust_test_00058",
+      "dust_test_00082"
+    ],
+    [
+      "dust_test_00084",
+      "dust_test_00099"
+    ],
+    [
+      "dust_test_00091",
+      "dust_test_00105",
+      "dust_test_00141"
+    ],
+    [
+      "dust_test_00094",
+      "dust_test_00113"
+    ],
+    [
+      "dust_test_00096",
+      "dust_test_00132"
+    ],
+    [
+      "dust_test_00100",
+      "dust_test_00115"
+    ],
+    [
+      "dust_test_00124",
+      "dust_test_00129"
+    ],
+    [
+      "dust_test_00142",
+      "dust_test_00144"
+    ]
+  ],
+  "exact_pixel_groups": [
+    [
+      "dust_test_00037",
+      "dust_test_00139"
+    ],
+    [
+      "dust_test_00053",
+      "dust_test_00064"
+    ],
+    [
+      "dust_test_00058",
+      "dust_test_00082"
+    ],
+    [
+      "dust_test_00065",
+      "dust_test_00128"
+    ],
+    [
+      "dust_test_00084",
+      "dust_test_00099"
+    ],
+    [
+      "dust_test_00091",
+      "dust_test_00105",
+      "dust_test_00141"
+    ],
+    [
+      "dust_test_00094",
+      "dust_test_00113"
+    ],
+    [
+      "dust_test_00096",
+      "dust_test_00132"
+    ],
+    [
+      "dust_test_00098",
+      "dust_train_00263"
+    ],
+    [
+      "dust_test_00100",
+      "dust_test_00115"
+    ],
+    [
+      "dust_test_00124",
+      "dust_test_00129"
+    ],
+    [
+      "dust_test_00142",
+      "dust_test_00144"
+    ]
+  ],
+  "exact_redundant_images": 13,
+  "exact_cross_split_groups": [
+    [
+      "dust_test_00098",
+      "dust_train_00263"
+    ]
+  ],
+  "similarity_candidates": 947,
+  "strong_similarity_pairs": 98,
+  "small_boxes_native_lt32": 460,
+  "tiny_min_dimension_lt2px": 0,
+  "method_limitations": [
+    "No original URLs/video IDs: source-scene grouping must be inferred visually.",
+    "Perceptual hashes retrieve candidates; false positives and missed crops are possible.",
+    "Contact-sheet visual screening is not exhaustive instance-by-instance relabeling.",
+    "Image-only weather tags cannot establish physical particle composition.",
+    "No cross-dataset COCO/DAWN overlap check: those datasets are not provided."
+  ],
+  "raw_pixel_groups": [
+    [
+      "dust_test_00037",
+      "dust_test_00139"
+    ],
+    [
+      "dust_test_00053",
+      "dust_test_00064"
+    ],
+    [
+      "dust_test_00058",
+      "dust_test_00082"
+    ],
+    [
+      "dust_test_00065",
+      "dust_test_00128"
+    ],
+    [
+      "dust_test_00084",
+      "dust_test_00099"
+    ],
+    [
+      "dust_test_00091",
+      "dust_test_00105",
+      "dust_test_00141"
+    ],
+    [
+      "dust_test_00094",
+      "dust_test_00113"
+    ],
+    [
+      "dust_test_00096",
+      "dust_test_00132"
+    ],
+    [
+      "dust_test_00098",
+      "dust_train_00263"
+    ],
+    [
+      "dust_test_00100",
+      "dust_test_00115"
+    ],
+    [
+      "dust_test_00124",
+      "dust_test_00129"
+    ],
+    [
+      "dust_test_00142",
+      "dust_test_00144"
+    ],
+    [
+      "dust_train_00067",
+      "dust_train_00222"
+    ],
+    [
+      "dust_train_00073",
+      "dust_train_00078"
+    ],
+    [
+      "dust_train_00258",
+      "dust_train_00264"
+    ],
+    [
+      "dust_train_00265",
+      "dust_train_00275"
+    ]
+  ],
+  "pixel_hash_space": "EXIF-transposed RGB pixels; raw_pixel_sha256 retained separately"
+}

@@ -1,0 +1,96 @@
+skip frozen_frontend_shared__xwod_sand_dust: locked by another worker
+C:\Users\ASUS\anaconda3\envs\adv_cv_project\lib\site-packages\detectron2\model_zoo\model_zoo.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+C:\Users\ASUS\anaconda3\envs\adv_cv_project\lib\site-packages\torch\functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\TensorShape.cpp:4319.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+W1128 16:28:31.714000 73940 site-packages\torch\fx\_symbolic_trace.py:52] is_fx_tracing will return true for both fx.symbolic_trace and torch.export. Please use is_fx_tracing_symbolic_tracing() for specifically fx.symbolic_trace or torch.compiler.is_compiling() for specifically torch.export/compile.
+RESULT frozen_frontend_enhance  xwod_sand_dust        AP50=48.38 30s
+RESULT frozen_raw               eval_moderate         AP50=40.11 8s
+RESULT frozen_frontend_channel  eval_moderate         AP50=52.01 15s
+skip frozen_frontend_shared__eval_moderate: locked by another worker
+RESULT frozen_frontend_enhance  eval_moderate         AP50=50.74 10s
+RESULT frozen_raw               eval_severe           AP50=15.55 9s
+skip frozen_frontend_channel__eval_severe: locked by another worker
+RESULT frozen_frontend_shared   eval_severe           AP50=27.75 18s
+skip frozen_frontend_enhance__eval_severe: locked by another worker
+RESULT generic_ts               xwod_sand_dust  s2026 student=50.22 teacher=49.17 restored=48.94 pseudo=858 R@.7=0.526 ret=-2.96 400s
+skip rtt_enhance__xwod_sand_dust__2026: locked by another worker
+RESULT rtt_shared               xwod_sand_dust  s2026 student=47.93 teacher=49.16 restored=45.83 pseudo=781 R@.7=0.485 ret=-1.30 478s
+skip generic_ts__eval_moderate__2026: locked by another worker
+RESULT rtt_enhance              eval_moderate   s2026 student=47.78 teacher=42.82 restored=55.66 pseudo=388 R@.7=0.358 ret=-2.19 170s
+skip rtt_shared__eval_moderate__2026: locked by another worker
+RESULT rtt_channel              eval_moderate   s2026 student=46.22 teacher=42.81 restored=52.00 pseudo=389 R@.7=0.367 ret=-0.98 164s
+skip generic_ts__eval_severe__2026: locked by another worker
+RESULT rtt_enhance              eval_severe     s2026 student=23.60 teacher=17.76 restored=31.88 pseudo=165 R@.7=0.156 ret=-1.88 142s
+skip rtt_shared__eval_severe__2026: locked by another worker
+RESULT rtt_channel              eval_severe     s2026 student=26.10 teacher=18.56 restored=32.59 pseudo=192 R@.7=0.175 ret=-0.98 154s
+skip generic_ts__xwod_sand_dust__2027: locked by another worker
+RESULT rtt_enhance              xwod_sand_dust  s2027 student=48.93 teacher=48.76 restored=46.62 pseudo=815 R@.7=0.495 ret=-5.11 439s
+skip rtt_shared__xwod_sand_dust__2027: locked by another worker
+RESULT rtt_channel              xwod_sand_dust  s2027 student=46.92 teacher=49.67 restored=45.81 pseudo=820 R@.7=0.495 ret=-3.01 416s
+skip generic_ts__eval_moderate__2027: locked by another worker
+RESULT rtt_enhance              eval_moderate   s2027 student=48.78 teacher=42.47 restored=53.83 pseudo=388 R@.7=0.358 ret=-2.66 165s
+skip rtt_shared__eval_moderate__2027: locked by another worker
+RESULT rtt_channel              eval_moderate   s2027 student=47.25 teacher=42.93 restored=54.04 pseudo=389 R@.7=0.366 ret=-0.96 148s
+skip generic_ts__eval_severe__2027: locked by another worker
+RESULT rtt_enhance              eval_severe     s2027 student=24.54 teacher=17.79 restored=31.16 pseudo=165 R@.7=0.157 ret=-0.50 133s
+skip rtt_shared__eval_severe__2027: locked by another worker
+RESULT rtt_channel              eval_severe     s2027 student=27.18 teacher=18.34 restored=32.54 pseudo=192 R@.7=0.176 ret=-1.76 134s
+skip generic_ts__xwod_sand_dust__2028: locked by another worker
+RESULT rtt_enhance              xwod_sand_dust  s2028 student=47.72 teacher=48.04 restored=45.99 pseudo=812 R@.7=0.494 ret=-5.90 404s
+skip rtt_shared__xwod_sand_dust__2028: locked by another worker
+RESULT rtt_channel              xwod_sand_dust  s2028 student=47.66 teacher=48.96 restored=46.15 pseudo=821 R@.7=0.496 ret=-3.73 393s
+skip generic_ts__eval_moderate__2028: locked by another worker
+RESULT rtt_enhance              eval_moderate   s2028 student=48.28 teacher=42.34 restored=55.27 pseudo=387 R@.7=0.359 ret=-0.57 147s
+skip rtt_shared__eval_moderate__2028: locked by another worker
+RESULT rtt_channel              eval_moderate   s2028 student=47.30 teacher=42.64 restored=52.09 pseudo=392 R@.7=0.367 ret=-0.52 140s
+skip generic_ts__eval_severe__2028: locked by another worker
+RESULT rtt_enhance              eval_severe     s2028 student=25.43 teacher=17.92 restored=31.38 pseudo=168 R@.7=0.159 ret=-0.17 122s
+skip rtt_shared__eval_severe__2028: locked by another worker
+RESULT rtt_channel              eval_severe     s2028 student=27.21 teacher=18.31 restored=32.53 pseudo=190 R@.7=0.175 ret=-0.02 137s
+skip frozen_frontend_enhance__eval_mild: locked by another worker
+RESULT frozen_raw               eval_clean            AP50=71.24 13s
+skip frozen_frontend_channel__eval_clean: locked by another worker
+RESULT frozen_frontend_shared   eval_clean            AP50=70.05 19s
+skip frozen_frontend_enhance__eval_clean: locked by another worker
+RESULT generic_ts               eval_mild       s2026 student=59.91 teacher=63.52 restored=62.98 pseudo=510 R@.7=0.476 ret=-2.61 153s
+skip rtt_enhance__eval_mild__2026: locked by another worker
+RESULT rtt_shared               eval_mild       s2026 student=62.64 teacher=63.83 restored=61.90 pseudo=560 R@.7=0.516 ret=-1.27 173s
+skip rtt_channel__eval_mild__2026: locked by another worker
+RESULT generic_ts               eval_clean      s2026 student=67.70 teacher=70.97 restored=66.44 pseudo=676 R@.7=0.605 ret=-2.98 152s
+skip rtt_enhance__eval_clean__2026: locked by another worker
+RESULT rtt_shared               eval_clean      s2026 student=67.97 teacher=71.05 restored=66.60 pseudo=676 R@.7=0.602 ret=-3.46 175s
+skip rtt_channel__eval_clean__2026: locked by another worker
+RESULT generic_ts               eval_mild       s2027 student=58.72 teacher=63.37 restored=61.66 pseudo=511 R@.7=0.478 ret=-3.08 146s
+skip rtt_enhance__eval_mild__2027: locked by another worker
+RESULT rtt_shared               eval_mild       s2027 student=61.13 teacher=64.01 restored=61.80 pseudo=554 R@.7=0.515 ret=-4.89 161s
+skip rtt_channel__eval_mild__2027: locked by another worker
+RESULT generic_ts               eval_clean      s2027 student=67.73 teacher=71.02 restored=66.04 pseudo=682 R@.7=0.610 ret=-1.17 148s
+skip rtt_enhance__eval_clean__2027: locked by another worker
+RESULT rtt_shared               eval_clean      s2027 student=67.49 teacher=71.30 restored=66.18 pseudo=675 R@.7=0.601 ret=-1.65 184s
+skip rtt_channel__eval_clean__2027: locked by another worker
+RESULT generic_ts               eval_mild       s2028 student=59.11 teacher=63.62 restored=62.65 pseudo=510 R@.7=0.477 ret=-5.06 140s
+skip rtt_enhance__eval_mild__2028: locked by another worker
+RESULT rtt_shared               eval_mild       s2028 student=61.39 teacher=62.90 restored=61.15 pseudo=558 R@.7=0.516 ret=-2.70 158s
+skip rtt_channel__eval_mild__2028: locked by another worker
+RESULT generic_ts               eval_clean      s2028 student=67.75 teacher=70.97 restored=67.25 pseudo=678 R@.7=0.608 ret=-1.50 142s
+skip rtt_enhance__eval_clean__2028: locked by another worker
+RESULT rtt_shared               eval_clean      s2028 student=67.68 teacher=71.18 restored=66.31 pseudo=679 R@.7=0.604 ret=-1.31 165s
+skip rtt_channel__eval_clean__2028: locked by another worker
+RESULT frozen_raw               xwod_haze_fog         AP50=54.71 17s
+RESULT frozen_frontend_channel  xwod_haze_fog         AP50=52.18 37s
+skip frozen_frontend_shared__xwod_haze_fog: locked by another worker
+RESULT frozen_frontend_enhance  xwod_haze_fog         AP50=58.48 17s
+skip generic_ts__xwod_haze_fog__2026: locked by another worker
+RESULT rtt_channel              xwod_haze_fog   s2026 student=52.87 teacher=55.30 restored=50.95 pseudo=456 R@.7=0.541 206s
+skip generic_ts__xwod_haze_fog__2027: locked by another worker
+RESULT rtt_channel              xwod_haze_fog   s2027 student=51.70 teacher=56.18 restored=51.89 pseudo=466 R@.7=0.547 201s
+skip generic_ts__xwod_haze_fog__2028: locked by another worker
+RESULT rtt_channel              xwod_haze_fog   s2028 student=53.68 teacher=55.93 restored=51.00 pseudo=464 R@.7=0.546 193s
+skip generic_ts__cdc_moderate__2026: locked by another worker
+RESULT rtt_channel              cdc_moderate    s2026 student=54.89 teacher=52.83 restored=59.97 pseudo=692 R@.7=0.453 228s
+skip generic_ts__cdc_moderate__2027: locked by another worker
+RESULT rtt_channel              cdc_moderate    s2027 student=54.89 teacher=52.54 restored=59.91 pseudo=684 R@.7=0.447 233s
+skip generic_ts__cdc_moderate__2028: locked by another worker
+RESULT rtt_channel              cdc_moderate    s2028 student=54.85 teacher=53.29 restored=59.71 pseudo=685 R@.7=0.451 205s
+Frozen dataset files unchanged: 1902

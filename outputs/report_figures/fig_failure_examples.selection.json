@@ -1,0 +1,60 @@
+{
+  "rule": "(not hand-picked; logged in fig_failure_examples.selection.json):\n  (a) small objects missed: the image with the most missed small boxes under DVG-MT;\n  (b) gate switched learning off: among images with estimated t > 0.45 and >= 3 boxes, the lowest DVG-MT recall;\n  (c) false positives in dense dust: among images with estimated t <= 0.40, the most DVG-MT false positives;\n  (d) success: the image where DVG-MT finds the most boxes that Frozen misses.\nEach rule skips images already chosen by an earlier rule.",
+  "dvgmt": "union0.6_gate0.45, seed 2026, fused",
+  "score_threshold": 0.5,
+  "iou": 0.5,
+  "rows": [
+    {
+      "row": "(a) Small, distant objects still missed",
+      "image_id": 2,
+      "xwod_file": "train/images/dust_test_00003.jpg",
+      "n": 23,
+      "small": 12,
+      "miss_small": 11,
+      "recall": 0.34782608695652173,
+      "fp": 6,
+      "gain": 2,
+      "t": 0.9790828824043274,
+      "fold": "A"
+    },
+    {
+      "row": "(b) Gate kept learning off (est. t > 0.45), yet detection is poor",
+      "image_id": 169,
+      "xwod_file": "train/images/dust_valid_00028.jpg",
+      "n": 3,
+      "small": 0,
+      "miss_small": 0,
+      "recall": 0.0,
+      "fp": 0,
+      "gain": 0,
+      "t": 0.7147213220596313,
+      "fold": "B"
+    },
+    {
+      "row": "(c) False positives in dense dust (est. t <= 0.40)",
+      "image_id": 1,
+      "xwod_file": "test/images/dust_test_00002.jpg",
+      "n": 10,
+      "small": 1,
+      "miss_small": 1,
+      "recall": 0.6,
+      "fp": 4,
+      "gain": 0,
+      "t": 0.3470713198184967,
+      "fold": "A"
+    },
+    {
+      "row": "(d) Success: objects found that the frozen detector misses",
+      "image_id": 97,
+      "xwod_file": "train/images/dust_train_00173.jpg",
+      "n": 9,
+      "small": 0,
+      "miss_small": 0,
+      "recall": 0.7777777777777778,
+      "fp": 0,
+      "gain": 2,
+      "t": 0.8826547265052795,
+      "fold": "B"
+    }
+  ]
+}

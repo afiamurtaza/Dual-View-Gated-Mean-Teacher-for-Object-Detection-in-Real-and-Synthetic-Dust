@@ -1,0 +1,19 @@
+{
+  "cdc_mild.meta.csv": "07e26a3fabff125aa3bf09f937ea07beba351a6ef97ff29c68af88e139e578c2",
+  "cdc_mild.txt": "a85cc28f997bed3b2976ad89e0e23066573d494f187dc0e090aa126ff3543c92",
+  "cdc_moderate.meta.csv": "5c8b304641aade51ae4a97cd0af071f405d5808204cf9607bbfc5e81073466bb",
+  "cdc_moderate.txt": "524727f922dd04bec0bb587a3965515ee5aa27921eb1c7de2f07f994400af57a",
+  "cdc_severe.meta.csv": "c2b011487d722bf836e51944bb8c7e7c6f09112fc343c5769e474785572c22c1",
+  "cdc_severe.txt": "7340d06e756dacdfeecfbc8272fd9a23e45c48bc2cef45e18f1b69c01526931d",
+  "meta.json": "e773b8dc55088ff936f99092c966de1a6a5529bf4b7a889869e60f5ef57e7ca9",
+  "probe_retention.meta.csv": "3ee2e88a5b6942addfbb776cfc4428078c82af19c8479d0b831372d433d145c6",
+  "probe_retention.txt": "cfe449293f8bf35667abffe774c762d6dc8cacabad910b1aae0c4fa040a22667",
+  "streamA_clean.meta.csv": "063cb1518a4df7385105498249d69e478044bb0538b9c7c838acafba7e04adb7",
+  "streamA_clean.txt": "08f1248866eee266bdb2a8027603723c4d325ecd11d01703ad276ed15aa4da0f",
+  "streamA_mild.meta.csv": "7e870a09ca51582271cbe56d0e30ab65fbdc5ad8753418e88bf15d17a72f1cc9",
+  "streamA_mild.txt": "43dd03939925c83a517d33e6360cdfd1d36e234edf3a23e21f8e10036fb3cd66",
+  "streamA_moderate.meta.csv": "6022c670cbed899c2f722eb57f4a1389557039e3b0fcb994949a06ca3709235a",
+  "streamA_moderate.txt": "f01847ab1166254734f86ccc9d7641e90e83ec09e0ec544502e417b63fd5ea8f",
+  "streamA_severe.meta.csv": "814630b63355139ed6376d516318d9559aaca4f2d3ed1ee9dd3b6fd36844e1d7",
+  "streamA_severe.txt": "dc7a8d9a2e1fee7e49904ebb610905abe84bdb6d2bf363495201593c1f077f7b"
+}
