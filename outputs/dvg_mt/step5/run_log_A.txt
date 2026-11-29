@@ -1,0 +1,14 @@
+C:\Users\ASUS\anaconda3\envs\adv_cv_project\lib\site-packages\detectron2\model_zoo\model_zoo.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+C:\Users\ASUS\anaconda3\envs\adv_cv_project\lib\site-packages\torch\functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\TensorShape.cpp:4319.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+W1128 21:03:46.126000 29148 site-packages\torch\fx\_symbolic_trace.py:52] is_fx_tracing will return true for both fx.symbolic_trace and torch.export. Please use is_fx_tracing_symbolic_tracing() for specifically fx.symbolic_trace or torch.compiler.is_compiling() for specifically torch.export/compile.
+RESULT sel_reset64   full           s2026 raw=51.65 tta=53.04 gated=127/265 steps=240 resets=4 ret=-0.79 277s
+skip sel_reset64 full 2027: locked
+RESULT sel_reset64   full           s2028 raw=51.11 tta=53.07 gated=127/265 steps=240 resets=4 ret=-0.20 313s
+skip sel_reset132 full 2026: locked
+RESULT sel_reset132  full           s2027 raw=50.53 tta=52.16 gated=127/265 steps=240 resets=2 ret=+0.00 302s
+skip sel_reset132 full 2028: locked
+RESULT sel_ema0.995  full           s2026 raw=51.03 tta=51.25 gated=127/265 steps=244 resets=0 ret=-3.23 306s
+skip sel_ema0.995 full 2027: locked
+RESULT sel_ema0.995  full           s2028 raw=50.96 tta=52.31 gated=127/265 steps=244 resets=0 ret=-1.54 240s

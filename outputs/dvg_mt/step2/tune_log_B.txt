@@ -1,0 +1,26 @@
+skip base A 2026: locked
+C:\Users\ASUS\anaconda3\envs\adv_cv_project\lib\site-packages\detectron2\model_zoo\model_zoo.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+C:\Users\ASUS\anaconda3\envs\adv_cv_project\lib\site-packages\torch\functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\TensorShape.cpp:4319.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+W1128 19:06:23.834000 52008 site-packages\torch\fx\_symbolic_trace.py:52] is_fx_tracing will return true for both fx.symbolic_trace and torch.export. Please use is_fx_tracing_symbolic_tracing() for specifically fx.symbolic_trace or torch.compiler.is_compiling() for specifically torch.export/compile.
+RESULT base                 foldB s2026 raw=53.20 tta=54.64 restored=47.68 steps=132 gated=0 219s
+skip thr0.6 A 2026: locked
+RESULT thr0.6               foldB s2026 raw=48.19 tta=51.48 restored=48.78 steps=132 gated=0 217s
+skip thr0.5 A 2026: locked
+RESULT thr0.5               foldB s2026 raw=47.83 tta=50.02 restored=47.92 steps=132 gated=0 209s
+skip union0.7 A 2026: locked
+RESULT union0.7             foldB s2026 raw=51.02 tta=52.25 restored=48.97 steps=132 gated=0 225s
+skip union0.6 A 2026: locked
+RESULT union0.6             foldB s2026 raw=50.81 tta=53.14 restored=51.75 steps=132 gated=0 226s
+skip gate0.45 B 2026: locked
+RESULT gate0.40             foldA s2026 raw=49.90 tta=52.53 restored=49.40 steps=80 gated=90 102s
+RESULT gate0.40             foldB s2026 raw=46.64 tta=50.71 restored=49.03 steps=96 gated=85 109s
+skip k1 A 2026: locked
+RESULT k1                   foldB s2026 raw=52.79 tta=55.14 restored=48.34 steps=33 gated=0 100s
+skip k2_lr3e-4 A 2026: locked
+RESULT k2_lr3e-4            foldB s2026 raw=51.90 tta=54.81 restored=48.57 steps=66 gated=0 132s
+skip union0.6_gate0.45 A 2026: locked
+RESULT union0.6_gate0.45    foldB s2026 raw=54.88 tta=56.27 restored=54.30 steps=112 gated=61 155s
+skip thr0.6_k2_lr3e-4 A 2026: locked
+RESULT thr0.6_k2_lr3e-4     foldB s2026 raw=52.33 tta=55.66 restored=49.70 steps=66 gated=0 97s

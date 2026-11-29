@@ -1,0 +1,12 @@
+skip base B 2027: locked
+C:\Users\ASUS\anaconda3\envs\adv_cv_project\lib\site-packages\detectron2\model_zoo\model_zoo.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+C:\Users\ASUS\anaconda3\envs\adv_cv_project\lib\site-packages\torch\functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\TensorShape.cpp:4319.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+W1128 19:38:19.497000 33228 site-packages\torch\fx\_symbolic_trace.py:52] is_fx_tracing will return true for both fx.symbolic_trace and torch.export. Please use is_fx_tracing_symbolic_tracing() for specifically fx.symbolic_trace or torch.compiler.is_compiling() for specifically torch.export/compile.
+RESULT union0.6_gate0.45    foldB s2027 raw=53.49 tta=56.06 restored=54.28 steps=112 gated=61 155s
+skip base B 2028: locked
+RESULT union0.6_gate0.45    foldB s2028 raw=55.51 tta=56.87 restored=54.58 steps=112 gated=61 161s
+RESULT base                 foldA s2027 raw=51.00 tta=51.95 restored=47.17 steps=136 gated=0 192s
+skip base A 2028: locked
+RESULT union0.6_gate0.45    foldA s2028 raw=53.19 tta=54.58 restored=50.84 steps=112 gated=66 150s

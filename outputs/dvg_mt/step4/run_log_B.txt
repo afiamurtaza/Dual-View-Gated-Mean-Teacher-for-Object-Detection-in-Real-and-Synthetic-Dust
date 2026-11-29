@@ -1,0 +1,38 @@
+skip sel full 2026: locked
+C:\Users\ASUS\anaconda3\envs\adv_cv_project\lib\site-packages\detectron2\model_zoo\model_zoo.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+C:\Users\ASUS\anaconda3\envs\adv_cv_project\lib\site-packages\torch\functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\TensorShape.cpp:4319.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+W1128 20:12:28.845000 54680 site-packages\torch\fx\_symbolic_trace.py:52] is_fx_tracing will return true for both fx.symbolic_trace and torch.export. Please use is_fx_tracing_symbolic_tracing() for specifically fx.symbolic_trace or torch.compiler.is_compiling() for specifically torch.export/compile.
+RESULT sel           full           s2027 raw=50.23 tta=51.63 gated=127/265 steps=244 ret=-4.62 316s
+skip sel full 2028: locked
+RESULT sel           eval_clean     s2026 raw=71.24 tta=71.61 gated=92/92 steps=0 ret=+0.00 60s
+RESULT sel           eval_clean     s2027 raw=71.24 tta=71.61 gated=92/92 steps=0 ret=+0.00 58s
+RESULT sel           eval_clean     s2028 raw=71.24 tta=71.61 gated=92/92 steps=0 ret=+0.00 57s
+RESULT sel           eval_mild      s2026 raw=62.74 tta=65.49 gated=57/92 steps=76 ret=-0.99 93s
+skip sel eval_mild 2027: locked
+RESULT sel           eval_mild      s2028 raw=62.89 tta=65.21 gated=57/92 steps=76 ret=-2.91 96s
+skip sel eval_moderate 2026: locked
+RESULT sel           eval_moderate  s2027 raw=45.21 tta=52.71 gated=27/92 steps=88 ret=-1.57 122s
+skip sel eval_moderate 2028: locked
+RESULT sel           eval_severe    s2026 raw=26.60 tta=33.33 gated=6/92 steps=92 ret=-0.50 134s
+skip sel eval_severe 2027: locked
+RESULT sel           eval_severe    s2028 raw=27.94 tta=35.05 gated=6/92 steps=92 ret=-0.03 135s
+skip ctl_enhance A 2026: locked
+RESULT ctl_enhance   A              s2027 raw=51.77 tta=53.85 gated=66/133 steps=112 143s
+skip ctl_enhance A 2028: locked
+RESULT ctl_enhance   B              s2026 raw=50.99 tta=51.73 gated=61/132 steps=112 157s
+skip ctl_enhance B 2027: locked
+RESULT ctl_enhance   B              s2028 raw=50.74 tta=50.78 gated=61/132 steps=112 161s
+skip ctl_contrast A 2026: locked
+RESULT ctl_contrast  A              s2027 raw=54.42 tta=54.94 gated=61/133 steps=124 161s
+skip ctl_contrast A 2028: locked
+RESULT ctl_contrast  B              s2026 raw=55.30 tta=53.40 gated=66/132 steps=124 161s
+skip ctl_contrast B 2027: locked
+RESULT ctl_contrast  B              s2028 raw=48.93 tta=52.37 gated=66/132 steps=124 159s
+skip ctl_random A 2026: locked
+RESULT ctl_random    A              s2027 raw=52.53 tta=52.98 gated=60/133 steps=120 156s
+skip ctl_random A 2028: locked
+RESULT ctl_random    B              s2026 raw=53.68 tta=56.64 gated=60/132 steps=128 166s
+skip ctl_random B 2027: locked
+RESULT ctl_random    B              s2028 raw=54.37 tta=51.31 gated=72/132 steps=120 125s

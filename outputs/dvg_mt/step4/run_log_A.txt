@@ -1,0 +1,35 @@
+C:\Users\ASUS\anaconda3\envs\adv_cv_project\lib\site-packages\detectron2\model_zoo\model_zoo.py:4: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+C:\Users\ASUS\anaconda3\envs\adv_cv_project\lib\site-packages\torch\functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\TensorShape.cpp:4319.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+W1128 20:11:41.110000 88312 site-packages\torch\fx\_symbolic_trace.py:52] is_fx_tracing will return true for both fx.symbolic_trace and torch.export. Please use is_fx_tracing_symbolic_tracing() for specifically fx.symbolic_trace or torch.compiler.is_compiling() for specifically torch.export/compile.
+RESULT sel           full           s2026 raw=51.60 tta=52.09 gated=127/265 steps=244 ret=-3.85 290s
+skip sel full 2027: locked
+RESULT sel           full           s2028 raw=51.17 tta=52.65 gated=127/265 steps=244 ret=-4.30 323s
+skip sel eval_mild 2026: locked
+RESULT sel           eval_mild      s2027 raw=63.14 tta=65.67 gated=57/92 steps=76 ret=-1.95 98s
+skip sel eval_mild 2028: locked
+RESULT sel           eval_moderate  s2026 raw=47.67 tta=53.75 gated=27/92 steps=88 ret=-2.67 124s
+skip sel eval_moderate 2027: locked
+RESULT sel           eval_moderate  s2028 raw=47.34 tta=53.14 gated=27/92 steps=88 ret=-1.15 118s
+skip sel eval_severe 2026: locked
+RESULT sel           eval_severe    s2027 raw=26.86 tta=34.12 gated=6/92 steps=92 ret=-1.23 137s
+skip sel eval_severe 2028: locked
+RESULT ctl_enhance   A              s2026 raw=50.96 tta=52.44 gated=66/133 steps=112 148s
+skip ctl_enhance A 2027: locked
+RESULT ctl_enhance   A              s2028 raw=51.11 tta=53.69 gated=66/133 steps=112 141s
+skip ctl_enhance B 2026: locked
+RESULT ctl_enhance   B              s2027 raw=50.74 tta=51.76 gated=61/132 steps=112 158s
+skip ctl_enhance B 2028: locked
+RESULT ctl_contrast  A              s2026 raw=53.62 tta=54.63 gated=61/133 steps=124 159s
+skip ctl_contrast A 2027: locked
+RESULT ctl_contrast  A              s2028 raw=52.49 tta=53.99 gated=61/133 steps=124 161s
+skip ctl_contrast B 2026: locked
+RESULT ctl_contrast  B              s2027 raw=54.49 tta=55.85 gated=66/132 steps=124 161s
+skip ctl_contrast B 2028: locked
+RESULT ctl_random    A              s2026 raw=51.51 tta=51.61 gated=61/133 steps=128 159s
+skip ctl_random A 2027: locked
+RESULT ctl_random    A              s2028 raw=52.57 tta=53.24 gated=73/133 steps=120 148s
+skip ctl_random B 2026: locked
+RESULT ctl_random    B              s2027 raw=48.16 tta=52.53 gated=59/132 steps=124 162s
+skip ctl_random B 2028: locked
