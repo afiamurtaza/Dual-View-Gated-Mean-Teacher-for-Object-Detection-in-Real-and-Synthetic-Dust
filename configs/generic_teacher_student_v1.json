@@ -1,0 +1,28 @@
+{
+  "method": "generic adapter mean-teacher detection control",
+  "seed": 2026,
+  "adapter_reduction": 32,
+  "learning_rate": 0.001,
+  "momentum": 0.9,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 1.0,
+  "teacher_ema_decay": 0.99,
+  "pseudo_label_confidence": 0.7,
+  "max_pseudo_labels_per_image": 100,
+  "min_box_side": 1.0,
+  "optimizer_image_batch": 4,
+  "feature_microbatch": 1,
+  "smoke_batches": 2,
+  "dev_stream": "streamA_moderate.txt",
+  "prediction_timing": "teacher_before_update",
+  "augmentation": {
+    "horizontal_flip_probability": 0.5,
+    "brightness": [0.7, 1.3],
+    "contrast": [0.7, 1.3],
+    "saturation": [0.6, 1.4],
+    "blur_probability": 0.2,
+    "blur_radius": [0.1, 1.0]
+  },
+  "no_target_label_access": true,
+  "physics_augmentation": false
+}

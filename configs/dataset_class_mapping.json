@@ -1,0 +1,12 @@
+{
+  "canonical_label_space": "xwod_0_based",
+  "description": "Use the existing XWOD order for derived COCO labels. Original handoff annotations and model heads retain their native IDs.",
+  "classes": [
+    {"name": "person", "xwod_id": 0, "coco_project_id": 1, "coco_original_id": 1, "d2_coco80_index": 0, "fine_tuned6_index": 0},
+    {"name": "car", "xwod_id": 1, "coco_project_id": 2, "coco_original_id": 3, "d2_coco80_index": 2, "fine_tuned6_index": 1},
+    {"name": "truck", "xwod_id": 2, "coco_project_id": 3, "coco_original_id": 8, "d2_coco80_index": 7, "fine_tuned6_index": 2},
+    {"name": "motorcycle", "xwod_id": 3, "coco_project_id": 5, "coco_original_id": 4, "d2_coco80_index": 3, "fine_tuned6_index": 4},
+    {"name": "bus", "xwod_id": 4, "coco_project_id": 4, "coco_original_id": 6, "d2_coco80_index": 5, "fine_tuned6_index": 3},
+    {"name": "bicycle", "xwod_id": 5, "coco_project_id": 6, "coco_original_id": 2, "d2_coco80_index": 1, "fine_tuned6_index": 5}
+  ]
+}

@@ -1,0 +1,436 @@
+{
+  "version": "final-freeze-v1",
+  "declared": "2026-11-28, after the R6 dev report and before any model has seen COCO eval, probe, or XWOD images",
+  "basis": {
+    "rtt_v2_protocol_sha256": "199f14f5f1e6c2bc51ca7feddd515745b7c8c95f5c1bc02390c02973cd254d8b",
+    "r6_summary_sha256": "67826f1d696f2e1871e1e9921e7d4fb07704b17bfef319c58edaa80f99ef1d47",
+    "code_sha256": {
+      "rtt_v2.py": "303f7f7a6f5fb064832ba7d6e696592490ec5ea96efb18fc97ddc4457728f96f",
+      "rtt_v2_experiment.py": "7201b891bcd42d88479c51cdc0c4ac7a3ca6297415c1ea309ef7f203bdbc3702",
+      "fast_bootstrap.py": "046fa98b71c772e827bcc517d932d4a1959b9fb808ddfaca3a124c2206ebfe62",
+      "teacher_student.py": "f940435e7ea6d63c7c061a782da9378b177a17ee9ee009d12351f1527ff15d97",
+      "yoo_reference.py": "568bed329c4e345fac8a610b00588b057abf59a5f6689c6dfcc365bcbecc0857"
+    }
+  },
+  "selection_rule": "Decided on dev (R6) only, by the declared R2 rule. (a) The final method is rtt_channel, the declared primary arm, whose comparisons with generic_ts and frozen_raw were SUPPORTED on all three seeds. (b) Carry every arm needed to re-test those supported claims and the teacher-side controls of the same question (rtt_shared for Q2, rtt_enhance for Q1), because the supported effect is on the teacher side. (c) Do not carry student-side Q3 arms: neither declared Q3 comparison was supported (dtl0-rtt_channel +1.12/+0.28; dtl0-tint -0.36/-0.33). (d) The arm with the best dev point estimate (rtt_channel_tint) is NOT chosen by eye. (e) No setting is changed from R6.",
+  "final_method": {
+    "name": "rtt_channel",
+    "teacher_view": "channel-dependent Level-1 restoration",
+    "student_view": "generic augmentation",
+    "deployment_readouts": [
+      "student on raw input (primary)",
+      "student on channel-restored input (secondary)"
+    ]
+  },
+  "arms": {
+    "adaptive": {
+      "generic_ts": [
+        "raw",
+        "generic"
+      ],
+      "rtt_enhance": [
+        "enhance",
+        "generic"
+      ],
+      "rtt_shared": [
+        "shared",
+        "generic"
+      ],
+      "rtt_channel": [
+        "channel",
+        "generic"
+      ]
+    },
+    "frozen": {
+      "frozen_raw": "raw",
+      "frozen_frontend_channel": "channel",
+      "frozen_frontend_shared": "shared",
+      "frozen_frontend_enhance": "enhance"
+    }
+  },
+  "not_carried": {
+    "rtt_channel_dtl0": "Q3 not supported on dev",
+    "rtt_channel_tint": "Q3 not supported on dev",
+    "R7 gate": "declared R5 go/no-go failed",
+    "R8 recovery/order on dev": "not run (time; lowest priority in the risk table)",
+    "R9 base-paper rerun": "not run; v1 record reported with the engine caveat",
+    "DAWN": "not audited; optional"
+  },
+  "settings": {
+    "seeds": [
+      2026,
+      2027,
+      2028
+    ],
+    "batch_size": 4,
+    "common_engine": {
+      "optimizer": "AdamW",
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "inner_steps_per_batch": 4,
+      "gradient_clip_norm": 1.0,
+      "teacher_ema_decay": 0.99,
+      "pseudo_label_confidence": 0.7,
+      "student_augmentation": "generic flip + brightness/contrast/saturation/blur from configs/generic_teacher_student_v1.json",
+      "randomness": "student augmentation keyed by SeedSequence([seed, batch, inner_step, image_index, 3100]); student dust/tint keyed by [seed, batch, inner_step, image_index, 8100]; skips do not shift draws between arms"
+    },
+    "restoration": {
+      "estimator": "Level-1 image-only estimator, configs/physics_adaptation_v1.json physics_level1 (unchanged)",
+      "model": "t_c(x) = exp(-r_c * tau(x)); J = (I - A) / max(t, 0.1) + A",
+      "channel": "estimated RGB attenuation ratios r_c (bounded to [0.7, 1.3])",
+      "shared": "r_R = r_G = r_B = 1 with the same tau(x), RGB airlight A, smoothing, estimator floor 0.15 and restoration floor 0.1",
+      "enhance": "non-physical control: gray-world white balance + CLAHE on L (LAB)"
+    },
+    "student_views": {
+      "generic": "generic augmentation only",
+      "dtl0": "Level-0 re-degradation (configs/physics_adaptation_v1.json physics_level0, caps blend<=0.12 and |dRGB|<=0.08), then generic augmentation",
+      "tint": "matched-strength non-physical tint: uniform blend toward a random RGB colour (each channel U[0.2, 0.9]) with the same per-image blend weight Level 0 would apply (and the same 0.08 RGB-change cap), then generic augmentation"
+    },
+    "source_checkpoint": "outputs/coco_readiness/checkpoints/model_final_b275ba.pkl",
+    "adapters": "16 Yoo-style adapters, reduction 32, 211,702 trainable parameters; original detector weights frozen"
+  },
+  "experiments": [
+    {
+      "tier": 1,
+      "name": "xwod_sand_dust",
+      "data": "265 curated XWOD sand/dust representatives (all curated splits; labels for scoring only)",
+      "stream": "outputs/final_v1/xwod_streams/xwod_sand_dust.txt",
+      "gt": "outputs/final_v1/evaluator_only/xwod_sand_dust.json",
+      "arms": "all adaptive x 3 seeds + all frozen",
+      "retention": true
+    },
+    {
+      "tier": 1,
+      "name": "coco_eval_moderate_severe",
+      "data": "92 frozen COCO eval scenes, synthetic moderate and severe dust",
+      "stream": "Dataset/.../processed/coco6/streams/streamA_{moderate,severe}.txt",
+      "gt": "outputs/final_v1/evaluator_only/eval_{condition}.json",
+      "arms": "all adaptive x 3 seeds + all frozen",
+      "retention": true
+    },
+    {
+      "tier": 2,
+      "name": "coco_eval_mild_clean",
+      "data": "92 frozen COCO eval scenes, mild and clean (harm checks)",
+      "stream": "streamA_{mild,clean}.txt",
+      "arms": "all adaptive x 3 seeds + all frozen",
+      "retention": true
+    },
+    {
+      "tier": 3,
+      "name": "xwod_haze_fog",
+      "data": "121 curated XWOD haze/fog representatives (other-weather control)",
+      "stream": "outputs/final_v1/xwod_streams/xwod_haze_fog.txt",
+      "gt": "outputs/final_v1/evaluator_only/xwod_haze_fog.json",
+      "arms": "generic_ts, rtt_channel x 3 seeds + all frozen",
+      "retention": false
+    },
+    {
+      "tier": 4,
+      "name": "clear_dust_clear_moderate",
+      "data": "frozen cdc_moderate stream: 24 clear probe + 92 dusty eval + 23 different clear probe",
+      "arms": "generic_ts, rtt_channel x 3 seeds + frozen_raw, frozen_frontend_channel",
+      "retention": false,
+      "note": "probe scenes are part of this stream, so the 47-scene retention readout is not applied to it"
+    }
+  ],
+  "run_order": "tier 1 before tier 2 before tier 3 before tier 4; seed-major inside a tier. If time runs out, unfinished tiers are reported as not run.",
+  "retention": "terminal student (no learning) on the 47 frozen probe scenes minus the source detector on the same scenes; 500-resample paired CI; 0.5-point guard reported",
+  "primary_metric": "online predict-before-update student AP50 on the raw input, mean over 3 seeds",
+  "secondary_metrics": [
+    "AP50-95",
+    "per-class AP50 (bicycle not interpreted on XWOD)",
+    "student on channel-restored input",
+    "teacher AP50",
+    "pseudo-label count/precision/recall at 0.7",
+    "retention",
+    "seconds per image",
+    "peak GPU memory",
+    "XWOD: estimated r_c distribution and restoration fallback rate vs synthetic dust"
+  ],
+  "confirmatory_comparisons": [
+    [
+      "rtt_channel",
+      "generic_ts",
+      "restored teacher (supported on dev)"
+    ],
+    [
+      "rtt_channel",
+      "frozen_raw",
+      "overall (supported on dev)"
+    ]
+  ],
+  "secondary_comparisons": [
+    [
+      "rtt_channel",
+      "rtt_shared",
+      "Q2 channel dependence"
+    ],
+    [
+      "rtt_channel",
+      "rtt_enhance",
+      "Q1 physics vs enhancement"
+    ],
+    [
+      "rtt_shared",
+      "rtt_enhance",
+      "shared restoration vs enhancement"
+    ],
+    [
+      "generic_ts",
+      "frozen_raw",
+      "engine"
+    ],
+    [
+      "rtt_channel@restored",
+      "frozen_frontend_channel",
+      "Q5 adaptation on top of the front end"
+    ],
+    [
+      "frozen_frontend_channel",
+      "frozen_raw",
+      "front end alone"
+    ],
+    [
+      "frozen_frontend_channel",
+      "frozen_frontend_enhance",
+      "front end: physics vs enhancement"
+    ]
+  ],
+  "decision_rules": {
+    "coco_eval": "Same as R2: seed-mean > 0 in moderate AND severe, AND for every seed the 95% paired CI excludes 0 in at least one of them.",
+    "xwod_sand_dust": "Single condition: seed-mean > 0 AND for every seed the 95% paired CI excludes 0. Frozen-vs-frozen comparisons use one CI.",
+    "secondary": "Reported with the same rule; not adjusted for multiple comparisons."
+  },
+  "uncertainty": "paired scene bootstrap per seed, 500 resamples, same resample for both methods; report each seed's 95% CI and the seed-mean point estimate. Contrasts are exploratory and not adjusted for multiple comparisons. Three seeds on the same images are not independent datasets. XWOD: scene bootstrap over images (near-duplicate groups were already reduced to one representative).",
+  "budget_check": {
+    "source_checkpoint": "outputs/coco_readiness/checkpoints/model_final_b275ba.pkl",
+    "adapters": "16 Yoo-style adapters, reduction 32, 211,702 trainable parameters; original detector weights frozen",
+    "engine": {
+      "optimizer": "AdamW",
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "inner_steps_per_batch": 4,
+      "gradient_clip_norm": 1.0,
+      "teacher_ema_decay": 0.99,
+      "pseudo_label_confidence": 0.7,
+      "student_augmentation": "generic flip + brightness/contrast/saturation/blur from configs/generic_teacher_student_v1.json",
+      "randomness": "student augmentation keyed by SeedSequence([seed, batch, inner_step, image_index, 3100]); student dust/tint keyed by [seed, batch, inner_step, image_index, 8100]; skips do not shift draws between arms"
+    },
+    "configured_budget": "K inner steps per batch for every arm; a batch with no pseudo-label above threshold takes no step",
+    "realised_optimizer_steps_dev": {
+      "clean": {
+        "generic_ts": [
+          64
+        ],
+        "rtt_channel": [
+          64
+        ],
+        "rtt_channel_dtl0": [
+          64
+        ],
+        "rtt_channel_tint": [
+          64
+        ],
+        "rtt_enhance": [
+          64
+        ],
+        "rtt_shared": [
+          64
+        ]
+      },
+      "mild": {
+        "generic_ts": [
+          64
+        ],
+        "rtt_channel": [
+          64
+        ],
+        "rtt_channel_dtl0": [
+          64
+        ],
+        "rtt_channel_tint": [
+          64
+        ],
+        "rtt_enhance": [
+          64
+        ],
+        "rtt_shared": [
+          64
+        ]
+      },
+      "moderate": {
+        "generic_ts": [
+          64
+        ],
+        "rtt_channel": [
+          64
+        ],
+        "rtt_channel_dtl0": [
+          64
+        ],
+        "rtt_channel_tint": [
+          64
+        ],
+        "rtt_enhance": [
+          64
+        ],
+        "rtt_shared": [
+          64
+        ]
+      },
+      "severe": {
+        "generic_ts": [
+          60
+        ],
+        "rtt_channel": [
+          64
+        ],
+        "rtt_channel_dtl0": [
+          64
+        ],
+        "rtt_channel_tint": [
+          64
+        ],
+        "rtt_enhance": [
+          64
+        ],
+        "rtt_shared": [
+          64
+        ]
+      }
+    }
+  },
+  "data_counts": {
+    "coco": {
+      "eval_clean": {
+        "source": "Dataset\\COCO\\acv-coco6\\acv-coco6\\data\\processed\\coco6\\splits\\eval.json",
+        "source_sha256": "88b9fbace60631a2c6ee2d112825dea809d5786f01682b18091cb80d424539cd",
+        "images": 92,
+        "boxes": 911,
+        "per_class": {
+          "bus": 74,
+          "person": 375,
+          "car": 307,
+          "truck": 63,
+          "motorcycle": 61,
+          "bicycle": 31
+        }
+      },
+      "probe_clean": {
+        "source": "Dataset\\COCO\\acv-coco6\\acv-coco6\\data\\processed\\coco6\\splits\\probe.json",
+        "source_sha256": "52d7994983f82bc4fbab8b68a99d282c8f05fb5bbb4c9791bf3bb91d8968a0f0",
+        "images": 47,
+        "boxes": 388,
+        "per_class": {
+          "truck": 26,
+          "car": 133,
+          "person": 138,
+          "bus": 34,
+          "motorcycle": 44,
+          "bicycle": 13
+        }
+      },
+      "eval_mild": {
+        "source": "Dataset\\COCO\\acv-coco6\\acv-coco6\\data\\processed\\coco6\\synth\\eval\\mild.json",
+        "source_sha256": "88b9fbace60631a2c6ee2d112825dea809d5786f01682b18091cb80d424539cd",
+        "images": 92,
+        "boxes": 911,
+        "per_class": {
+          "bus": 74,
+          "person": 375,
+          "car": 307,
+          "truck": 63,
+          "motorcycle": 61,
+          "bicycle": 31
+        }
+      },
+      "eval_moderate": {
+        "source": "Dataset\\COCO\\acv-coco6\\acv-coco6\\data\\processed\\coco6\\synth\\eval\\moderate.json",
+        "source_sha256": "88b9fbace60631a2c6ee2d112825dea809d5786f01682b18091cb80d424539cd",
+        "images": 92,
+        "boxes": 911,
+        "per_class": {
+          "bus": 74,
+          "person": 375,
+          "car": 307,
+          "truck": 63,
+          "motorcycle": 61,
+          "bicycle": 31
+        }
+      },
+      "eval_severe": {
+        "source": "Dataset\\COCO\\acv-coco6\\acv-coco6\\data\\processed\\coco6\\synth\\eval\\severe.json",
+        "source_sha256": "88b9fbace60631a2c6ee2d112825dea809d5786f01682b18091cb80d424539cd",
+        "images": 92,
+        "boxes": 911,
+        "per_class": {
+          "bus": 74,
+          "person": 375,
+          "car": 307,
+          "truck": 63,
+          "motorcycle": 61,
+          "bicycle": 31
+        }
+      }
+    },
+    "xwod": {
+      "sand_dust": {
+        "images": 265,
+        "boxes": 1413,
+        "per_class": {
+          "car": 848,
+          "truck": 143,
+          "bus": 57,
+          "person": 322,
+          "motorcycle": 38,
+          "bicycle": 5
+        },
+        "images_without_boxes": 0,
+        "sizes": {
+          "640x640": 122,
+          "1280x720": 20,
+          "1280x960": 8,
+          "1280x854": 4,
+          "1280x852": 4
+        },
+        "source_groups": 265,
+        "stream": "outputs/final_v1/xwod_streams/xwod_sand_dust.txt"
+      },
+      "haze_fog": {
+        "images": 121,
+        "boxes": 749,
+        "per_class": {
+          "car": 581,
+          "bus": 38,
+          "person": 64,
+          "truck": 45,
+          "motorcycle": 13,
+          "bicycle": 8
+        },
+        "images_without_boxes": 0,
+        "sizes": {
+          "1280x720": 7,
+          "1280x721": 7,
+          "1280x960": 7,
+          "1280x854": 5,
+          "1280x800": 4
+        },
+        "source_groups": 121,
+        "stream": "outputs/final_v1/xwod_streams/xwod_haze_fog.txt"
+      }
+    }
+  },
+  "caveats_declared_before_scores": [
+    "Synthetic COCO dust uses the same scattering model the restorer inverts (circularity); XWOD is the transfer test.",
+    "XWOD labels follow XWOD annotation conventions, not COCO; absolute AP is not comparable between the two datasets.",
+    "XWOD sand/dust bicycle support is tiny (5 boxes): per-class bicycle AP is not interpreted.",
+    "All 265 sand/dust representatives are used because no model fitting or selection uses XWOD labels; the curated train/valid/test split names are irrelevant here.",
+    "XWOD image sizes vary (mostly 640x640 and 1280x720); the detector resizes as in dev.",
+    "Haze/fog is outside the dust prior design; it is a control, not a target.",
+    "Three seeds on the same images are not independent datasets; GPU nondeterminism is about 0.7 AP50 on 63 scenes.",
+    "Realised optimiser steps can differ slightly between arms when a batch has no pseudo-label above 0.7 (seen on dev severe: generic_ts 60 vs 64).",
+    "No setting changes after the first final score. A crashed run restarts from source with the same seed."
+  ],
+  "untouched_until_now": "COCO eval (92), probe (47), XWOD and DAWN have not been passed through any model in this project protocol before this freeze."
+}

@@ -1,0 +1,76 @@
+{
+  "version": "rtt-v2",
+  "declared": "2026-11-28, before any v2 run (pipeline_revised.md Step R2; scope approved by the professor)",
+  "research_question": "Can an image-estimated dust prior, requiring no separately trained restoration network or source-data access during adaptation, improve online teacher-student detection in dust, and where in the teacher-student pipeline should it enter?",
+  "scene_count": 63,
+  "batch_size": 4,
+  "streams": "outputs/coco_readiness/dev_streams_v1/streamA_{condition}.txt",
+  "conditions": ["moderate", "severe", "mild", "clean"],
+  "seeds": [2026, 2027, 2028],
+  "source_checkpoint": "outputs/coco_readiness/checkpoints/model_final_b275ba.pkl",
+  "adapters": "16 Yoo-style adapters, reduction 32, 211,702 trainable parameters; original detector weights frozen",
+  "common_engine": {
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "inner_steps_per_batch": 4,
+    "gradient_clip_norm": 1.0,
+    "teacher_ema_decay": 0.99,
+    "pseudo_label_confidence": 0.7,
+    "student_augmentation": "generic flip + brightness/contrast/saturation/blur from configs/generic_teacher_student_v1.json",
+    "randomness": "student augmentation keyed by SeedSequence([seed, batch, inner_step, image_index, 3100]); student dust/tint keyed by [seed, batch, inner_step, image_index, 8100]; skips do not shift draws between arms"
+  },
+  "restoration": {
+    "estimator": "Level-1 image-only estimator, configs/physics_adaptation_v1.json physics_level1 (unchanged)",
+    "model": "t_c(x) = exp(-r_c * tau(x)); J = (I - A) / max(t, 0.1) + A",
+    "channel": "estimated RGB attenuation ratios r_c (bounded to [0.7, 1.3])",
+    "shared": "r_R = r_G = r_B = 1 with the same tau(x), RGB airlight A, smoothing, estimator floor 0.15 and restoration floor 0.1",
+    "enhance": "non-physical control: gray-world white balance + CLAHE on L (LAB)"
+  },
+  "student_views": {
+    "generic": "generic augmentation only",
+    "dtl0": "Level-0 re-degradation (configs/physics_adaptation_v1.json physics_level0, caps blend<=0.12 and |dRGB|<=0.08), then generic augmentation",
+    "tint": "matched-strength non-physical tint: uniform blend toward a random RGB colour (each channel U[0.2, 0.9]) with the same per-image blend weight Level 0 would apply (and the same 0.08 RGB-change cap), then generic augmentation"
+  },
+  "methods": {
+    "frozen_raw": "source detector on raw images",
+    "frozen_frontend_channel": "source detector on channel-dependent restored images",
+    "frozen_frontend_shared": "source detector on shared-transmission restored images",
+    "generic_ts": "teacher raw, student raw + generic",
+    "rtt_enhance": "teacher enhanced, student raw + generic",
+    "rtt_shared": "teacher shared-transmission restored, student raw + generic",
+    "rtt_channel": "teacher channel-dependent restored, student raw + generic (proposed teacher)",
+    "rtt_channel_dtl0": "teacher channel-dependent restored, student Level-0 dust + generic (restore to teach, degrade to learn)",
+    "rtt_channel_tint": "teacher channel-dependent restored, student matched tint + generic (control for dtl0)"
+  },
+  "predictions_recorded": "Before any update that uses the batch: student on raw input (primary), teacher on raw input, teacher on its teacher view (pseudo-label source), and student on channel-restored input (secondary Q5 readout).",
+  "primary_metric": "online student AP50 on the raw input view, 63 scenes, mean over the three seeds",
+  "secondary_metrics": ["online teacher AP50", "AP50-95", "student AP50 on channel-restored inputs", "pseudo-label count and precision/recall at 0.7", "terminal-student clean retention"],
+  "primary_comparisons": [
+    ["rtt_channel", "rtt_shared", "Q2 channel dependence"],
+    ["rtt_channel", "rtt_enhance", "Q1 physics vs enhancement"],
+    ["rtt_channel", "generic_ts", "Q1 restored teacher"],
+    ["rtt_channel_dtl0", "rtt_channel", "Q3 degrade to learn"],
+    ["rtt_channel_dtl0", "rtt_channel_tint", "Q3 dust vs tint"]
+  ],
+  "secondary_comparisons": [
+    ["rtt_shared", "rtt_enhance", "shared restoration vs enhancement"],
+    ["generic_ts", "frozen_raw", "engine"],
+    ["rtt_channel", "frozen_raw", "overall"],
+    ["rtt_channel@restored", "frozen_frontend_channel", "Q5 does adaptation add to the front end (restored-input readout)"]
+  ],
+  "uncertainty": "paired scene bootstrap per seed, 500 resamples, same resample for both methods; report each seed's 95% CI and the seed-mean point estimate. Contrasts are exploratory and not adjusted for multiple comparisons. Three seeds on the same images are not independent datasets.",
+  "decision_rule": "A gap is supported only if the seed-mean point estimate is positive in moderate AND severe, AND for every seed the 95% CI excludes 0 in at least one of moderate/severe. Mild and clean are reported as harm checks. No method settings change after seeing v2 scores.",
+  "retention": {
+    "scenes": "32 clean dev scenes disjoint from adaptation (outputs/dev_refinements_v1/evaluator_only/clean_dev_retention32.json, stream probe_retention.txt)",
+    "readout": "terminal student after the full stream, no learning/EMA during scoring",
+    "report": "terminal minus source AP50 with a paired 500-resample scene bootstrap 95% CI; the original 0.5-point guard is reported alongside",
+    "noise_note": "observed run-to-run GPU nondeterminism ~0.7 AP50 on the 63-scene stream"
+  },
+  "r5_go_no_go": {
+    "data": "frozen teacher on moderate+severe dev, raw vs channel-restored views; evaluator-only ground truth",
+    "signals": ["in-box median estimated transmission (lower = riskier)", "fraction of clipped restored pixels in the box", "disagreement = 1 - best same-class IoU with a raw-view teacher box at score >= 0.5"],
+    "rule": "Run the R7 gate experiment only if some signal has AUROC >= 0.60 for predicting incorrect restored pseudo-labels (score > 0.7, no same-class GT match at IoU 0.5) AND gating its riskiest third removes a larger fraction of incorrect than of correct pseudo-labels. Otherwise report the negative result and skip R7."
+  },
+  "untouched": "COCO eval (92), probe (47), XWOD and DAWN until Step R10; all 1,902 frozen dataset files are hashed before and after"
+}

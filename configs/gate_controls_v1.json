@@ -1,0 +1,7 @@
+{
+  "gated_fraction": 0.47924528301886793,
+  "contrast_cut": 0.15494678560292946,
+  "contrast_vs_t_spearman": 0.2126684978959806,
+  "same_decision_fraction": 0.5849056603773585,
+  "note": "unlabelled XWOD sand/dust images only; no labels used"
+}
